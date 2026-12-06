@@ -87,10 +87,42 @@ html.imp #pr{display:block;color:#000;font:10.5pt/1.45 var(--sans)}
 #pr thead{display:table-header-group}
 #pr tr{break-inside:avoid}
 }
+/* ── Pantalla de inicio ── */
+html.in-on{overflow:hidden}
+#intro{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;padding:72px 24px;text-align:center;overflow-x:hidden;overflow-y:auto;background:radial-gradient(60% 48% at 50% 40%,var(--halo) 0%,rgba(245,250,255,0) 72%),linear-gradient(160deg,var(--s1) 0%,var(--s2) 58%,var(--s3) 100%);background-color:var(--s2);transition:opacity .6s ease,filter .6s ease,visibility 0s}
+#intro.out{opacity:0;filter:blur(8px);visibility:hidden;pointer-events:none;transition:opacity .6s ease,filter .6s ease,visibility 0s linear .6s}
+#intro .mid{margin:auto;max-width:100%}
+#intro h1{font:italic 700 clamp(2.6rem,8.4vw,5.6rem)/1.04 var(--serif);color:var(--ink);text-wrap:balance}
+#intro .su{display:inline-block;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+#intro .ln{position:relative}
+#intro .su p{font:italic 500 clamp(1.05rem,3.4vw,1.9rem)/1.3 var(--serif);color:var(--soft);white-space:nowrap}
+#intro .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#intro .w{display:inline-block;white-space:nowrap}
+#intro .ch{opacity:0}#intro .ch.on{opacity:1}#intro .ch.cur{position:relative}
+#intro .ch.cur::after{content:"";position:absolute;right:-4px;top:.14em;bottom:.1em;width:2px;border-radius:1px;background:var(--ink);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+#intro .go{position:absolute;left:100%;top:50%;margin-left:14px;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#1f56c9;color:#fff;opacity:0;visibility:hidden;transform:translate(-10px,-50%) scale(.6);transition:opacity .45s ease,transform .6s var(--ease),background-color .2s,visibility 0s}
+#intro .go.on{opacity:1;visibility:visible;transform:translateY(-50%)}
+#intro .go:hover{background:var(--ink)}
+#intro .go svg{width:22px;height:22px;transition:transform .3s var(--ease)}
+#intro .go:hover svg{transform:translateX(3px)}
+#intro .cr{position:absolute;top:calc(env(safe-area-inset-top,0px) + 16px);right:16px;max-width:calc(100% - 32px);padding:9px 16px;border:1px solid var(--line);border-radius:16px;background:var(--pill);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);text-align:right;animation:rise .8s ease .15s both}
+#intro .cr small{display:block;color:var(--soft);font-size:.78rem;line-height:1.3}
+#intro .cr b{display:block;font:italic 700 1.2rem/1.2 var(--serif)}
+.sl2{display:none}
+@media(max-width:600px){.sl2{display:block}.gh.sl{display:none}}
+@media(max-width:480px){#intro .go{width:40px;height:40px;margin-left:10px}#intro .go svg{width:19px;height:19px}}
 </style></head><body>
+<section id="intro" aria-label="Pantalla de inicio">
+<div class="cr" role="note"><small>Diseño y programación</small><b>Rómulo Fioravante</b></div>
+<div class="mid">
+<h1><span class="sr">Sistema Defensoría</span><span id="in-t" aria-hidden="true"></span></h1>
+<div class="su"><div class="ln"><p><span class="sr">Ministerio Público de Misiones</span><span id="in-s" aria-hidden="true"></span></p><button class="go" data-a="enter" aria-label="Ingresar" title="Ingresar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div>
+</div>
+</section>
 <div class="sc" data-a="nav"></div>
-<aside class="side"><div class="brand"><b>Defensoría Civil y Comercial</b><small>Ministerio Público de Misiones</small></div><nav id="nav"></nav></aside>
-<div class="wrap"><header class="top"><button class="gh mbtn" data-a="nav" aria-label="Menú">Menú</button><h1 id="ttl">Panel</h1><small id="clk"></small><button class="gh" data-a="help" aria-label="Ayuda">Ayuda</button><button class="gh" data-a="set" aria-label="Respaldo">Respaldo</button></header><main id="main"></main></div>
+<aside class="side"><div class="brand"><b>Defensoría Civil y Comercial</b><small>Ministerio Público de Misiones</small></div><nav id="nav"></nav><div class="sl2"><div class="sep"></div><button class="nv" data-a="exit">Salir</button></div></aside>
+<div class="wrap"><header class="top"><button class="gh mbtn" data-a="nav" aria-label="Menú">Menú</button><h1 id="ttl">Panel</h1><small id="clk"></small><button class="gh" data-a="help" aria-label="Ayuda">Ayuda</button><button class="gh" data-a="set" aria-label="Respaldo">Respaldo</button><button class="gh sl" data-a="exit" aria-label="Salir">Salir</button></header><main id="main"></main></div>
 <div id="mo"></div><div id="ts"></div><div id="pr"></div>
 <script>
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
@@ -245,4 +277,36 @@ document.addEventListener('input',e=>{if(e.target.id=='q'){S.q=e.target.value;S.
 document.addEventListener('keydown',e=>{if(e.key=='Escape')closeM();if((e.key=='Enter'||e.key==' ')&&e.target.classList.contains('tile')){e.preventDefault();e.target.click()}});
 const clk=()=>$('#clk').innerHTML=new Date().toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit'})+'<br>Defensoría Civil y Comercial';
 clk();setInterval(clk,30000);cargar();
+</script>
+<script>
+/* ── Pantalla de inicio: escritura animada, ingresar y salir ── */
+(()=>{
+const D=document,H=D.documentElement,I=D.getElementById('intro'),E1=D.getElementById('in-t'),E2=D.getElementById('in-s'),G=I.querySelector('.go');
+const TX1='Sistema Defensoría',TX2='Ministerio Público de Misiones';
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let tm=0,run=0,skip=null;
+const rest=()=>[...D.body.children].filter(e=>e!==I&&e.tagName!='SCRIPT');
+const build=(el,txt)=>{el.textContent='';const o=[];txt.split(' ').forEach((w,i)=>{if(i)el.append(' ');const s=D.createElement('span');s.className='w';for(const c of w){const k=D.createElement('span');k.className='ch';k.textContent=c;s.append(k);o.push(k)}el.append(s)});return o};
+const fuentes=()=>Promise.race([Promise.all(['italic 700 40px "Cormorant Garamond"','italic 500 20px "Cormorant Garamond"'].map(f=>D.fonts.load(f))),new Promise(r=>setTimeout(r,1500))]).catch(()=>{});
+function play(){
+const id=++run;clearTimeout(tm);G.classList.remove('on');
+const a=build(E1,TX1),b=build(E2,TX2),all=[...a,...b];let i=0,cur=null;
+skip=()=>{if(id!==run)return;run++;clearTimeout(tm);skip=null;all.forEach(k=>k.classList.add('on'));cur&&cur.classList.remove('cur');G.classList.add('on')};
+if(reduce){skip();return}
+const step=()=>{if(id!==run)return;
+if(i<all.length){cur&&cur.classList.remove('cur');cur=all[i++];cur.classList.add('on','cur');tm=setTimeout(step,i==a.length?560:(i<a.length?85:46)+Math.random()*38)}
+else tm=setTimeout(()=>{if(id!==run)return;skip=null;G.classList.add('on');tm=setTimeout(()=>cur&&cur.classList.remove('cur'),800)},140)};
+(D.fonts?fuentes():Promise.resolve()).then(()=>{if(id===run)tm=setTimeout(step,300)})}
+function enter(){if(!G.classList.contains('on')||I.classList.contains('out'))return;run++;clearTimeout(tm);I.classList.add('out');H.classList.remove('in-on');rest().forEach(e=>e.inert=false);const m=D.getElementById('main');m.classList.remove('in');void m.offsetWidth;m.classList.add('in')}
+function show(){D.body.classList.remove('nav');rest().forEach(e=>e.inert=true);H.classList.add('in-on');I.classList.remove('out');scrollTo(0,0);play()}
+D.addEventListener('click',e=>{
+if(skip&&I.contains(e.target)){skip();return}
+const t=e.target.closest('[data-a]');if(!t)return;const a=t.dataset.a;
+if(a=='enter')enter();
+else if(a=='exit'){D.body.classList.remove('nav');modal('¿Salir del sistema?','<p>Vas a volver a la pantalla de inicio. Lo que agregaste o cambiaste queda guardado en este navegador.</p>','<button class="btn g" data-a="x">Cancelar</button><button class="btn r" data-a="leave">Sí, salir</button>',{np:1});const md=D.querySelector('#mo .md');if(md)md.style.width='min(400px,100%)'}
+else if(a=='leave'){closeM();show()}});
+D.addEventListener('keydown',e=>{if(e.key!='Enter'&&e.key!=' ')return;if(skip){e.preventDefault();skip();return}
+if(e.key=='Enter'&&!I.classList.contains('out')&&G.classList.contains('on')&&e.target===D.body){e.preventDefault();enter()}});
+show();
+})();
 </script></body></html>
