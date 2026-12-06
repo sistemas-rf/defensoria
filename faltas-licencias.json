@@ -1,0 +1,1457 @@
+{
+  "app": "faltas-licencias",
+  "version": 1,
+  "exportedAt": "2026-11-30T22:23:04.334Z",
+  "origen": "firebase",
+  "total": 181,
+  "registros": [
+    {
+      "articulo": "art 295",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "id002aee372391a",
+      "inicio": "2026-11-25",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#3465a4",
+      "dias": 1,
+      "id": "id00b0f924ebe268",
+      "inicio": "2026-10-07",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "art 312",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "id0129d1a6fc3d2",
+      "inicio": "2026-08-20",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#4e9a06",
+      "dias": 1,
+      "id": "id02747f1b66916",
+      "inicio": "2026-06-26",
+      "nombre": "Cedron Noelia Aurora"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#ef2929",
+      "dias": 2,
+      "id": "id0285f7241167f",
+      "inicio": "2026-09-10",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art. 272",
+      "color": "#cc0000",
+      "dias": 1,
+      "id": "id030b22b8f9d168",
+      "inicio": "2026-04-07",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "293 compensacion",
+      "color": "#73d216",
+      "dias": 4,
+      "id": "id030e0d3ac1ee98",
+      "inicio": "2025-11-25",
+      "nombre": "Corrales Alicia Mariela"
+    },
+    {
+      "articulo": "272",
+      "color": "#3465a4",
+      "dias": 1,
+      "id": "id038d8801127c48",
+      "inicio": "2026-06-24",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "ART 293",
+      "color": "#fcaf3e",
+      "dias": 1,
+      "id": "id03bf517eeaf8a8",
+      "inicio": "2026-03-25",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#007bff",
+      "dias": 2,
+      "id": "id03d2c4a58c7a18",
+      "inicio": "2026-07-27",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "art 312",
+      "color": "#3465a4",
+      "dias": 1,
+      "id": "id0406ef9104df7",
+      "inicio": "2026-09-09",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#729fcf",
+      "dias": 1,
+      "id": "id047429cfe2e68",
+      "inicio": "2026-02-27",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#8ae234",
+      "dias": 1,
+      "id": "id04faaea5fb7828",
+      "inicio": "2026-06-09",
+      "nombre": "Pablos Patricia"
+    },
+    {
+      "articulo": "293 compensacion",
+      "color": "#0f4c75",
+      "dias": 1,
+      "id": "id053da59ba3bb68",
+      "inicio": "2025-11-07",
+      "nombre": "Gonzalez Alberto Misael"
+    },
+    {
+      "articulo": "art 274",
+      "color": "#5c3566",
+      "dias": 2,
+      "id": "id07be603b2e6078",
+      "inicio": "2026-06-24",
+      "nombre": "Corrales Alicia Mariela"
+    },
+    {
+      "articulo": "293",
+      "color": "#ad7fa8",
+      "dias": 2,
+      "id": "id08052565de98",
+      "inicio": "2025-11-13",
+      "nombre": "Gonzalez Alberto Misael"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "id089ee275deea1",
+      "inicio": "2026-08-11",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "ART 295",
+      "color": "#204a87",
+      "dias": 2,
+      "id": "id0a2d08f2deb088",
+      "inicio": "2026-08-24",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "PREMIO ESTIMULO",
+      "color": "#8ae234",
+      "dias": 5,
+      "id": "id0c1f10f7ce148",
+      "inicio": "2026-09-14",
+      "nombre": "Riveros Patricia Soledad"
+    },
+    {
+      "articulo": "0",
+      "color": "#3d7033",
+      "dias": 2,
+      "id": "id0e5eb6a9a15cd8",
+      "inicio": "2025-09-18",
+      "nombre": "Ramos Marcelo Gustavo"
+    },
+    {
+      "articulo": "ART. 293",
+      "color": "#fcaf3e",
+      "dias": 2,
+      "id": "id0eef13173fca5",
+      "inicio": "2026-06-29",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#73d216",
+      "dias": 1,
+      "id": "id0f7654a2c45d2",
+      "inicio": "2026-08-12",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#75507b",
+      "dias": 1,
+      "id": "id106366e13ec638",
+      "inicio": "2026-10-23",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "272",
+      "color": "#ad7fa8",
+      "dias": 1,
+      "id": "id1155c1560fdee",
+      "inicio": "2025-09-19",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "art. 293",
+      "color": "#0f4c75",
+      "dias": 5,
+      "id": "id13ee3640456a68",
+      "inicio": "2026-03-09",
+      "nombre": "Fioravante Romulo"
+    },
+    {
+      "articulo": "295 compensación",
+      "color": "#ad7fa8",
+      "dias": 3,
+      "id": "id16d59c6b7ed0f8",
+      "inicio": "2026-02-18",
+      "nombre": "Cardozo Maria Raquel"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#3465a4",
+      "dias": 1,
+      "id": "id173562dc3d6638",
+      "inicio": "2026-11-04",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "art 312",
+      "color": "#edd400",
+      "dias": 1,
+      "id": "id1a325758cc38d",
+      "inicio": "2026-09-11",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#ef2929",
+      "dias": 1,
+      "id": "id1ac37e56b81bd",
+      "inicio": "2026-09-21",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#5c3566",
+      "dias": 1,
+      "id": "id1dd5635e185778",
+      "inicio": "2026-05-27",
+      "nombre": "Gonzalez Alberto Misael"
+    },
+    {
+      "articulo": "art. 272",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "id1eb6bb7f9ece08",
+      "inicio": "2026-06-08",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "272",
+      "color": "#f57900",
+      "dias": 1,
+      "id": "id1f90624736dcf",
+      "inicio": "2026-04-22",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#edd400",
+      "dias": 1,
+      "id": "id1ff1786714d51",
+      "inicio": "2026-10-21",
+      "nombre": "Cardozo Maria Raquel"
+    },
+    {
+      "articulo": "293 lic compensatoria",
+      "color": "#ef2929",
+      "dias": 2,
+      "id": "id21be3cdf630378",
+      "inicio": "2025-11-12",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#4e9a06",
+      "dias": 4,
+      "id": "id2258d4670e71f",
+      "inicio": "2026-11-24",
+      "nombre": "Corrales Alicia Mariela"
+    },
+    {
+      "articulo": "295",
+      "color": "#c64600",
+      "dias": 5,
+      "id": "id22a90b6bc56db",
+      "inicio": "2025-09-01",
+      "nombre": "Bazante Nadia Romina"
+    },
+    {
+      "articulo": "ART 272",
+      "color": "#4e9a06",
+      "dias": 1,
+      "id": "id25451ca9b4d108",
+      "inicio": "2026-05-26",
+      "nombre": "Cedron Noelia Aurora"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#fcaf3e",
+      "dias": 6,
+      "id": "id26c6dc4b6b4be8",
+      "inicio": "2026-05-11",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "art. 293",
+      "color": "#204a87",
+      "dias": 2,
+      "id": "id271390018b954",
+      "inicio": "2026-04-06",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "art. 272",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "id299c7cc88f5c38",
+      "inicio": "2026-04-21",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#75507b",
+      "dias": 1,
+      "id": "id2a742110d7b698",
+      "inicio": "2026-04-30",
+      "nombre": "Cardozo Maria Raquel"
+    },
+    {
+      "articulo": "art. 312",
+      "color": "#ad7fa8",
+      "dias": 2,
+      "id": "id2c0626dbc6365",
+      "inicio": "2026-02-12",
+      "nombre": "Corrales Alicia Mariela"
+    },
+    {
+      "articulo": "295",
+      "color": "#ae1e25",
+      "dias": 5,
+      "id": "id2d085b49b83f4",
+      "inicio": "2025-09-08",
+      "nombre": "Bazante Nadia Romina"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#4e9a06",
+      "dias": 1,
+      "id": "id2dee23d7774468",
+      "inicio": "2026-09-10",
+      "nombre": "Cedron Noelia Aurora"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#cc0000",
+      "dias": 1,
+      "id": "id3109561ffae5e8",
+      "inicio": "2026-11-06",
+      "nombre": "Cardozo Maria Raquel"
+    },
+    {
+      "articulo": "293 compensacion",
+      "color": "#ad7fa8",
+      "dias": 1,
+      "id": "id317548b73521c8",
+      "inicio": "2025-11-12",
+      "nombre": "Gonzalez Alberto Misael"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#3465a4",
+      "dias": 1,
+      "id": "id36315bf48128e",
+      "inicio": "2026-04-07",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#f57900",
+      "dias": 1,
+      "id": "id3693e0c98b2438",
+      "inicio": "2026-05-29",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "Art.272",
+      "color": "#3465a4",
+      "dias": 1,
+      "id": "id39ab62148e62b",
+      "inicio": "2026-03-25",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#edd400",
+      "dias": 2,
+      "id": "id3a3abef4413bf8",
+      "inicio": "2026-08-26",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "312",
+      "color": "#00ff40",
+      "dias": 2,
+      "id": "id3c590b3ff2e2f8",
+      "inicio": "2026-02-12",
+      "nombre": "Riveros Patricia Soledad"
+    },
+    {
+      "articulo": "art. 293",
+      "color": "#4e9a06",
+      "dias": 1,
+      "id": "id3f31956c29f97",
+      "inicio": "2026-03-20",
+      "nombre": "Cedron Noelia Aurora"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#ef2929",
+      "dias": 1,
+      "id": "id41251bcbe83e1",
+      "inicio": "2026-04-21",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art 293.",
+      "color": "#3465a4",
+      "dias": 10,
+      "id": "id41574c3016729",
+      "inicio": "2026-06-08",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "272",
+      "color": "#f6d32d",
+      "dias": 1,
+      "id": "id44573adcec629",
+      "inicio": "2025-09-11",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "ART. 293 COMPENSACION",
+      "color": "#f57900",
+      "dias": 3,
+      "id": "id471fc99a0d9e08",
+      "inicio": "2026-03-30",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "comp feria",
+      "color": "#bb00ff",
+      "dias": 12,
+      "id": "id49112154101ee",
+      "inicio": "2026-02-02",
+      "nombre": "Magnani Enzo Luciano"
+    },
+    {
+      "articulo": "293",
+      "color": "#204a87",
+      "dias": 5,
+      "id": "id49335f8e52ead",
+      "inicio": "2026-05-04",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#cc0000",
+      "dias": 4,
+      "id": "id4951b2f46c75c",
+      "inicio": "2026-11-24",
+      "nombre": "Cardozo Maria Raquel"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#4e9a06",
+      "dias": 1,
+      "id": "id49dfb86a750278",
+      "inicio": "2026-11-02",
+      "nombre": "Cedron Noelia Aurora"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#3465a4",
+      "dias": 1,
+      "id": "id4a1660aa20cf68",
+      "inicio": "2026-09-03",
+      "nombre": "Bazante Nadia Romina"
+    },
+    {
+      "articulo": "0",
+      "color": "#0f4c75",
+      "dias": 1,
+      "id": "id4c11ac67bd133",
+      "inicio": "2025-10-02",
+      "nombre": "Riveros Patricia Soledad"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#e9b96e",
+      "dias": 1,
+      "id": "id4c38f64529d248",
+      "inicio": "2026-06-05",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "ART 272",
+      "color": "#f57900",
+      "dias": 1,
+      "id": "id4e34eb413e18c8",
+      "inicio": "2026-11-10",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "art. 2",
+      "color": "#8ae234",
+      "dias": 1,
+      "id": "id514106bdfadf5",
+      "inicio": "2026-04-22",
+      "nombre": "Pablos Patricia"
+    },
+    {
+      "articulo": "art 323",
+      "color": "#f57900",
+      "dias": 5,
+      "id": "id51516c44fc2068",
+      "inicio": "2026-10-26",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "272",
+      "color": "#fce94f",
+      "dias": 1,
+      "id": "id51ac84e3e70f2",
+      "inicio": "2026-06-26",
+      "nombre": "Cardozo Maria Raquel"
+    },
+    {
+      "articulo": "272",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "id52da66cd1a42a",
+      "inicio": "2026-06-05",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "art 295 compensacion",
+      "color": "#ad7fa8",
+      "dias": 3,
+      "id": "id56857c9d8d40d",
+      "inicio": "2026-02-18",
+      "nombre": "Corrales Alicia Mariela"
+    },
+    {
+      "articulo": "312",
+      "color": "#007bff",
+      "dias": 3,
+      "id": "id56a3d91256c51",
+      "inicio": "2026-02-18",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "art. 272",
+      "color": "#5c3566",
+      "dias": 1,
+      "id": "id59fc3773f3682",
+      "inicio": "2025-12-18",
+      "nombre": "Cardozo Maria Raquel"
+    },
+    {
+      "articulo": "art. 293",
+      "color": "#204a87",
+      "dias": 3,
+      "id": "id5be8b00a9f8a5",
+      "inicio": "2026-03-30",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "272",
+      "color": "#0f4c75",
+      "dias": 1,
+      "id": "id5ce6e486311818",
+      "inicio": "2025-09-30",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#75507b",
+      "dias": 1,
+      "id": "id5dbdbd2788f09",
+      "inicio": "2026-05-21",
+      "nombre": "Gonzalez Alberto Misael"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#c17d11",
+      "dias": 1,
+      "id": "id5ef4afd82ae378",
+      "inicio": "2026-08-05",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "295",
+      "color": "#204a87",
+      "dias": 2,
+      "id": "id61891b8e11dbf8",
+      "inicio": "2026-04-27",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#c17d11",
+      "dias": 1,
+      "id": "id623e1f43c41a1",
+      "inicio": "2026-10-16",
+      "nombre": "Magnani Enzo Luciano"
+    },
+    {
+      "articulo": "ART 293",
+      "color": "#f57900",
+      "dias": 2,
+      "id": "id63d1871860ca9",
+      "inicio": "2026-07-07",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "premio estímulo",
+      "color": "#007bff",
+      "dias": 5,
+      "id": "id658b22d054c44",
+      "inicio": "2026-02-09",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "árt 293 compensación",
+      "color": "#4e9a06",
+      "dias": 1,
+      "id": "id663406e977dce8",
+      "inicio": "2026-06-29",
+      "nombre": "Cedron Noelia Aurora"
+    },
+    {
+      "articulo": "ART 272",
+      "color": "#f57900",
+      "dias": 1,
+      "id": "id69898d7a4e9cb",
+      "inicio": "2026-07-02",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "293",
+      "color": "#ad7fa8",
+      "dias": 5,
+      "id": "id6a4f5e536fab2",
+      "inicio": "2026-02-02",
+      "nombre": "Gonzalez Alberto Misael"
+    },
+    {
+      "articulo": "272",
+      "color": "#f57900",
+      "dias": 1,
+      "id": "id6b80f6be93a158",
+      "inicio": "2026-02-20",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "ART 272",
+      "color": "#73d216",
+      "dias": 1,
+      "id": "id6cf2b4e5121c88",
+      "inicio": "2026-03-02",
+      "nombre": "Cedron Noelia Aurora"
+    },
+    {
+      "articulo": "art 274",
+      "color": "#9141ac",
+      "dias": 1,
+      "id": "id6de29b2cd48bd8",
+      "inicio": "2026-05-26",
+      "nombre": "Magnani Enzo Luciano"
+    },
+    {
+      "articulo": "art272",
+      "color": "#f57900",
+      "dias": 1,
+      "id": "id6ea313ef8849b8",
+      "inicio": "2026-09-21",
+      "nombre": "Fioravante Romulo"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#3465a4",
+      "dias": 1,
+      "id": "id70c4d1433174d8",
+      "inicio": "2026-09-02",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "art. 295",
+      "color": "#ef2929",
+      "dias": 1,
+      "id": "id70ec1e9a2a8158",
+      "inicio": "2026-05-14",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#ce5c00",
+      "dias": 1,
+      "id": "id711634730559e8",
+      "inicio": "2026-04-22",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "art 312",
+      "color": "#ef2929",
+      "dias": 1,
+      "id": "id720aaef52f90d8",
+      "inicio": "2026-03-17",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#cc0000",
+      "dias": 1,
+      "id": "id72df653a984cd8",
+      "inicio": "2026-05-04",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art293",
+      "color": "#c17d11",
+      "dias": 2,
+      "id": "id72e9610334c1e8",
+      "inicio": "2026-10-15",
+      "nombre": "Pablos Patricia"
+    },
+    {
+      "articulo": "ART, 293 COMPENSACION",
+      "color": "#f57900",
+      "dias": 1,
+      "id": "id737e53599e1188",
+      "inicio": "2026-05-04",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#3465a4",
+      "dias": 1,
+      "id": "id7420d64044fd9",
+      "inicio": "2026-09-10",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#5c3566",
+      "dias": 1,
+      "id": "id7439efe2b4c9e8",
+      "inicio": "2026-05-14",
+      "nombre": "Gonzalez Alberto Misael"
+    },
+    {
+      "articulo": "0",
+      "color": "#3465a4",
+      "dias": 26,
+      "id": "id75e375c5cf5fa",
+      "inicio": "2025-10-13",
+      "nombre": "Magnani Enzo Luciano"
+    },
+    {
+      "articulo": "ART. 293",
+      "color": "#5c3566",
+      "dias": 2,
+      "id": "id764a7d04eb73c",
+      "inicio": "2026-09-10",
+      "nombre": "Cardozo Maria Raquel"
+    },
+    {
+      "articulo": "293 compensacion",
+      "color": "#fcaf3e",
+      "dias": 3,
+      "id": "id77156e7bf4f87",
+      "inicio": "2025-11-18",
+      "nombre": "Ramos Marcelo Gustavo"
+    },
+    {
+      "articulo": "ART. 293",
+      "color": "#fcaf3e",
+      "dias": 1,
+      "id": "id78f9bd373f6fa8",
+      "inicio": "2026-04-17",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "293",
+      "color": "#f57900",
+      "dias": 5,
+      "id": "id79ba8b2bf05758",
+      "inicio": "2026-02-23",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "ART 323",
+      "color": "#4e9a06",
+      "dias": 5,
+      "id": "id7a226989e15c7",
+      "inicio": "2026-09-21",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#f57900",
+      "dias": 1,
+      "id": "id7b4eb9a125c06",
+      "inicio": "2026-08-03",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "293",
+      "color": "#8f5902",
+      "dias": 1,
+      "id": "id7cb76b9408a0b",
+      "inicio": "2025-10-17",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "0",
+      "color": "#8f5902",
+      "dias": 1,
+      "id": "id7d8aa563cf5cb",
+      "inicio": "2025-10-23",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#007bff",
+      "dias": 1,
+      "id": "id802e82095ab368",
+      "inicio": "2026-05-20",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#ef2929",
+      "dias": 3,
+      "id": "id82386533bebf38",
+      "inicio": "2026-08-20",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art. 295",
+      "color": "#5c3566",
+      "dias": 3,
+      "id": "id83e035ae44dde",
+      "inicio": "2026-04-22",
+      "nombre": "Corrales Alicia Mariela"
+    },
+    {
+      "articulo": "art. 293",
+      "color": "#edd400",
+      "dias": 3,
+      "id": "id83e474a1d7994",
+      "inicio": "2026-04-08",
+      "nombre": "Cardozo Maria Raquel"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#0f4c75",
+      "dias": 3,
+      "id": "id856dd85b1df65",
+      "inicio": "2026-06-24",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "id860e0e26bf0048",
+      "inicio": "2026-04-21",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "319",
+      "color": "#73d216",
+      "dias": 1,
+      "id": "id894d27d0448f68",
+      "inicio": "2026-10-16",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "312",
+      "color": "#73d216",
+      "dias": 1,
+      "id": "id8c447dff6a8bf",
+      "inicio": "2025-11-03",
+      "nombre": "Corrales Alicia Mariela"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#3465a4",
+      "dias": 2,
+      "id": "id8d0844196cdcc",
+      "inicio": "2026-08-20",
+      "nombre": "Bazante Nadia Romina"
+    },
+    {
+      "articulo": "293 compensacion",
+      "color": "#007bff",
+      "dias": 3,
+      "id": "id8e7f52ab384668",
+      "inicio": "2026-03-30",
+      "nombre": "Bazante Nadia Romina"
+    },
+    {
+      "articulo": "compensación",
+      "color": "#c4a000",
+      "dias": 3,
+      "id": "id8f1d8e2b1a16d",
+      "inicio": "2026-07-06",
+      "nombre": "Ramos Marcelo Gustavo"
+    },
+    {
+      "articulo": "ART 293",
+      "color": "#f57900",
+      "dias": 5,
+      "id": "id90103300d65928",
+      "inicio": "2026-07-27",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "312",
+      "color": "#007bff",
+      "dias": 1,
+      "id": "id9143937c9af03",
+      "inicio": "2025-11-25",
+      "nombre": "Cedron Noelia Aurora"
+    },
+    {
+      "articulo": "295",
+      "color": "#1e40af",
+      "dias": 3,
+      "id": "id91be6f85165518",
+      "inicio": "2025-09-03",
+      "nombre": "Corrales Alicia Mariela"
+    },
+    {
+      "articulo": "293 lic comp",
+      "color": "#0f4c75",
+      "dias": 4,
+      "id": "id952e63c14da5f8",
+      "inicio": "2025-11-10",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "293",
+      "color": "#5c3566",
+      "dias": 1,
+      "id": "id956cf3e533da2",
+      "inicio": "2026-04-10",
+      "nombre": "Gonzalez Alberto Misael"
+    },
+    {
+      "articulo": "0",
+      "color": "#fce94f",
+      "dias": 26,
+      "id": "id9b240fc7a55cd8",
+      "inicio": "2025-10-13",
+      "nombre": "Pablos Patricia"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#fce94f",
+      "dias": 1,
+      "id": "id9ed402cb38405",
+      "inicio": "2026-08-14",
+      "nombre": "Cardozo Maria Raquel"
+    },
+    {
+      "articulo": "art. 293",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "id9fcfc2071e4908",
+      "inicio": "2026-05-18",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "art. 272",
+      "color": "#cc0000",
+      "dias": 1,
+      "id": "ida1b46722ecc6d",
+      "inicio": "2026-04-16",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "0",
+      "color": "#228c5a",
+      "dias": 2,
+      "id": "ida2a0fdea06d64",
+      "inicio": "2025-09-25",
+      "nombre": "Ramos Marcelo Gustavo"
+    },
+    {
+      "articulo": "ART. 312",
+      "color": "#4e9a06",
+      "dias": 1,
+      "id": "ida2f16a87044378",
+      "inicio": "2026-09-25",
+      "nombre": "Cedron Noelia Aurora"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#3465a4",
+      "dias": 1,
+      "id": "ida48123d382048",
+      "inicio": "2026-05-05",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "ida4f7f4ab937c7",
+      "inicio": "2026-04-10",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "art. 312",
+      "color": "#75507b",
+      "dias": 1,
+      "id": "idab593dd19705e",
+      "inicio": "2026-10-29",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "293",
+      "color": "#3465a4",
+      "dias": 4,
+      "id": "idab9012facfa8e",
+      "inicio": "2026-05-08",
+      "nombre": "Gonzalez Juan Jose"
+    },
+    {
+      "articulo": "art 312",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "idabf570d72fc168",
+      "inicio": "2026-08-12",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "idacf1484fa968d8",
+      "inicio": "2026-09-10",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "art 312",
+      "color": "#f57900",
+      "dias": 1,
+      "id": "idad95f237f39b7",
+      "inicio": "2026-08-21",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "comp feria",
+      "color": "#bbff00",
+      "dias": 12,
+      "id": "idae66c70496a21",
+      "inicio": "2026-02-02",
+      "nombre": "Pablos Patricia"
+    },
+    {
+      "articulo": "295",
+      "color": "#007bff",
+      "dias": 2,
+      "id": "idae7b79d98db6f",
+      "inicio": "2026-06-18",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "272",
+      "color": "#2ec27e",
+      "dias": 1,
+      "id": "idaecb648b98c418",
+      "inicio": "2025-09-22",
+      "nombre": "Cedron Noelia Aurora"
+    },
+    {
+      "articulo": "ART 293",
+      "color": "#c17d11",
+      "dias": 3,
+      "id": "idafe6dcee4d4a",
+      "inicio": "2026-10-19",
+      "nombre": "Ramos Marcelo Gustavo"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "idb217e7bdad178",
+      "inicio": "2026-10-02",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "art. 293",
+      "color": "#ef2929",
+      "dias": 1,
+      "id": "idb25c393cfb14d8",
+      "inicio": "2026-05-21",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#ef2929",
+      "dias": 1,
+      "id": "idb8e8137658631",
+      "inicio": "2026-11-13",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#f57900",
+      "dias": 1,
+      "id": "idbae479928454",
+      "inicio": "2026-09-25",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#204a87",
+      "dias": 2,
+      "id": "idbdf4a3abcf743",
+      "inicio": "2026-05-26",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#3465a4",
+      "dias": 1,
+      "id": "idc1038dc5b0bc",
+      "inicio": "2026-03-06",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "293",
+      "color": "#75507b",
+      "dias": 3,
+      "id": "idc37db2eb194928",
+      "inicio": "2025-11-18",
+      "nombre": "Cardozo Maria Raquel"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#5c3566",
+      "dias": 3,
+      "id": "idc3908efb4116d8",
+      "inicio": "2026-09-07",
+      "nombre": "Corrales Alicia Mariela"
+    },
+    {
+      "articulo": "312",
+      "color": "#f57900",
+      "dias": 2,
+      "id": "idc3b36c1e5bc12",
+      "inicio": "2026-02-18",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "ART 272",
+      "color": "#fcaf3e",
+      "dias": 1,
+      "id": "idc7545df0666d78",
+      "inicio": "2026-05-15",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "295 - licencia medica",
+      "color": "#ef2929",
+      "dias": 1,
+      "id": "idc8682d08307008",
+      "inicio": "2026-06-23",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#cc0000",
+      "dias": 1,
+      "id": "idca713725ed9768",
+      "inicio": "2026-10-16",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "319",
+      "color": "#00ffff",
+      "dias": 3,
+      "id": "idca932919cb90c",
+      "inicio": "2025-09-01",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "art 312",
+      "color": "#a40000",
+      "dias": 2,
+      "id": "idcb58d0876433f",
+      "inicio": "2026-07-27",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art. 272",
+      "color": "#5c3566",
+      "dias": 1,
+      "id": "idccf3b8ccb2ec08",
+      "inicio": "2026-05-04",
+      "nombre": "Gonzalez Alberto Misael"
+    },
+    {
+      "articulo": "293 lic. comp.",
+      "color": "#8ae234",
+      "dias": 3,
+      "id": "idd1443edac43cf8",
+      "inicio": "2025-11-18",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#75507b",
+      "dias": 1,
+      "id": "idd36b498eef7d3",
+      "inicio": "2026-08-12",
+      "nombre": "Gonzalez Alberto Misael"
+    },
+    {
+      "articulo": "293",
+      "color": "#007bff",
+      "dias": 5,
+      "id": "idd3b1ed77c0eb28",
+      "inicio": "2026-02-02",
+      "nombre": "Ramos Marcelo Gustavo"
+    },
+    {
+      "articulo": "293",
+      "color": "#2ec27e",
+      "dias": 2,
+      "id": "idd4e47fe1dba208",
+      "inicio": "2025-10-07",
+      "nombre": "Cedron Noelia Aurora"
+    },
+    {
+      "articulo": "ART 293",
+      "color": "#ce5c00",
+      "dias": 1,
+      "id": "idd5c783635536",
+      "inicio": "2026-03-20",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#cc0000",
+      "dias": 2,
+      "id": "idd936a97be41ad8",
+      "inicio": "2026-04-13",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "Compensación de Feria",
+      "color": "#00ff1e",
+      "dias": 17,
+      "id": "idd9fc36b17cb958",
+      "inicio": "2026-02-18",
+      "nombre": "Riveros Patricia Soledad"
+    },
+    {
+      "articulo": "ART 293",
+      "color": "#75507b",
+      "dias": 1,
+      "id": "iddbd30f7682d6d8",
+      "inicio": "2026-06-11",
+      "nombre": "Gonzalez Juan Jose"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#5c3566",
+      "dias": 1,
+      "id": "iddcdcae573cbb9",
+      "inicio": "2026-08-28",
+      "nombre": "Gonzalez Alberto Misael"
+    },
+    {
+      "articulo": "art. 272",
+      "color": "#5c3566",
+      "dias": 1,
+      "id": "iddd16ae5de7b91",
+      "inicio": "2026-05-06",
+      "nombre": "Cardozo Maria Raquel"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "iddd71b3f937d7a8",
+      "inicio": "2026-05-13",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "293",
+      "color": "#5c3566",
+      "dias": 1,
+      "id": "iddf917d3062ba6",
+      "inicio": "2026-03-17",
+      "nombre": "Gonzalez Alberto Misael"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#3465a4",
+      "dias": 2,
+      "id": "ide0c107b8142308",
+      "inicio": "2026-06-25",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "310 inc 1",
+      "color": "#3465a4",
+      "dias": 2,
+      "id": "ide3ef287c30494",
+      "inicio": "2026-09-23",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#f57900",
+      "dias": 3,
+      "id": "ide56120b31f81d8",
+      "inicio": "2026-11-11",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "ART. 293",
+      "color": "#fcaf3e",
+      "dias": 1,
+      "id": "ide5c8b678ccff48",
+      "inicio": "2026-05-29",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "295",
+      "color": "#c17d11",
+      "dias": 3,
+      "id": "ide78ce65c92d9f",
+      "inicio": "2026-08-18",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#204a87",
+      "dias": 2,
+      "id": "ide7b1f36e74247",
+      "inicio": "2026-06-25",
+      "nombre": "Palacios Ana Gabriela"
+    },
+    {
+      "articulo": "ART 323",
+      "color": "#edd400",
+      "dias": 5,
+      "id": "ide97aabf729e338",
+      "inicio": "2026-10-26",
+      "nombre": "Fioravante Romulo"
+    },
+    {
+      "articulo": "art 272 y certificado medico",
+      "color": "#204a87",
+      "dias": 2,
+      "id": "idea7e5a58454a5",
+      "inicio": "2026-03-12",
+      "nombre": "Sosa Rita Cecilia"
+    },
+    {
+      "articulo": "272",
+      "color": "#1e40af",
+      "dias": 2,
+      "id": "ideab2561d6f3ae",
+      "inicio": "2025-09-25",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "ART. 293",
+      "color": "#fcaf3e",
+      "dias": 1,
+      "id": "ideb6b15603e5998",
+      "inicio": "2026-05-18",
+      "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "idee707fdbb62fb8",
+      "inicio": "2026-10-01",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "art 312",
+      "color": "#ef2929",
+      "dias": 3,
+      "id": "idf079d698c6b078",
+      "inicio": "2026-03-02",
+      "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#204a87",
+      "dias": 1,
+      "id": "idf20d2d884252f",
+      "inicio": "2026-05-19",
+      "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "art 274",
+      "color": "#9141ac",
+      "dias": 1,
+      "id": "idf6ef28cd119548",
+      "inicio": "2026-06-11",
+      "nombre": "Magnani Enzo Luciano"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#f57900",
+      "dias": 1,
+      "id": "idf9b5b0326f0128",
+      "inicio": "2026-10-09",
+      "nombre": "Gonzalez Alberto Misael"
+    },
+    {
+      "articulo": "293 compensacion",
+      "color": "#fcaf3e",
+      "dias": 4,
+      "id": "idff13ba801b9cc",
+      "inicio": "2025-11-04",
+      "nombre": "Boillat Cesar Enrique"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#edd400",
+      "dias": 5,
+      "id": "idff1c0797e5121",
+      "inicio": "2026-11-02",
+      "nombre": "Gudiño Natalia Esther"
+    }
+  ]
+}

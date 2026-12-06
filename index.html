@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Defensoría Civil y Comercial · Gestión</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,700&display=swap" rel="stylesheet">
+<style>
+:root{--s1:#e6f1fc;--s2:#d5e7f8;--s3:#c6dcf3;--halo:#f5faff;--soft:#46607f;--ink:#0c2a60;--pill:rgba(255,255,255,.55);--card:rgba(255,255,255,.9);--line:rgba(12,42,96,.14);--serif:'Cormorant Garamond',Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;--ease:cubic-bezier(.16,1,.3,1);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{margin:0;box-sizing:inherit;-webkit-tap-highlight-color:transparent}
+html{background:var(--s2);scroll-padding-top:env(safe-area-inset-top,0px)}
+body{min-height:100vh;font:15px/1.5 var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased;background:radial-gradient(60% 48% at 50% 40%,var(--halo) 0%,rgba(245,250,255,0) 72%),linear-gradient(160deg,var(--s1) 0%,var(--s2) 58%,var(--s3) 100%) fixed;background-color:var(--s2)}
+h1,h2,h3,.brand b,.nv,.st b,.tile b,.it time{font-family:var(--serif);font-style:italic}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:8px}
+@keyframes rise{from{opacity:0;filter:blur(6px)}to{opacity:1;filter:none}}
+@keyframes out{to{opacity:0}}
+.side{position:fixed;inset:0 auto 0 0;width:272px;z-index:40;overflow:auto;padding:calc(env(safe-area-inset-top,0px) + 22px) 14px calc(env(safe-area-inset-bottom,0px) + 14px);border-right:1px solid var(--line);background:rgba(255,255,255,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .45s var(--ease)}
+.brand{padding:0 8px 16px;margin-bottom:8px;border-bottom:1px solid var(--line)}.brand b{display:block;font-size:1.65rem;line-height:1.1;font-weight:700}.brand small{font:italic 500 1.1rem var(--serif);color:var(--soft)}
+.nv{display:flex;align-items:center;gap:10px;width:100%;padding:6px 16px;border-radius:999px;text-align:left;font-size:1.28rem;font-weight:500;line-height:1.2;transition:background-color .2s}
+.nv:hover{background:rgba(12,42,96,.07)}.nv.on{background:var(--ink);color:#fff}
+.nv em{margin-left:auto;padding:4px 8px;border-radius:999px;background:var(--ink);color:#fff;font:600 12px/1 var(--sans)}.nv.on em{background:#fff;color:var(--ink)}
+.sep{height:1px;background:var(--line);margin:10px 8px}
+.sc{position:fixed;inset:0;z-index:35;background:rgba(12,42,96,.28);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}body.nav .sc{opacity:1;visibility:visible}
+.wrap{margin-left:272px}
+header.top{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:31;display:flex;align-items:center;gap:10px;margin:10px 22px 0;padding:.45rem 1.2rem .45rem 1.6rem;border:1px solid var(--line);border-radius:999px;background:var(--pill);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+header.top h1{flex:1;font-size:clamp(1.4rem,2.6vw,1.9rem);line-height:1.2;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header.top small{color:var(--soft);text-align:right;line-height:1.25;font-size:.8rem;font-variant-numeric:tabular-nums}
+.gh{padding:7px 16px;border:1px solid var(--line);border-radius:999px;background:var(--pill);font-size:.88rem;font-weight:500;white-space:nowrap;transition:background-color .2s}.gh:hover{background:rgba(255,255,255,.9)}
+.mbtn{display:none}
+main{padding:22px;max-width:1180px;margin:0 auto}main.in{animation:rise .8s ease both}
+main>h3{font-size:1.9rem;font-weight:700}
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:clamp(22px,4vw,38px) 20px;border:1px solid var(--line);border-radius:28px;background:var(--card);backdrop-filter:blur(10px)}
+.hero h2{font-size:clamp(2.1rem,6vw,3.8rem);line-height:1.05;font-weight:700;text-wrap:balance}
+.hero p{min-width:min(100%,320px);padding-top:12px;border-top:1px solid var(--line);font:italic 500 clamp(1.1rem,2.4vw,1.5rem)/1.3 var(--serif);color:var(--soft);text-transform:capitalize}
+.qa{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:6px}
+.btn{padding:10px 22px;border-radius:999px;background:var(--ink);color:#fff;font-weight:500;font-size:.95rem;transition:opacity .2s,background-color .2s}.btn:hover{opacity:.88}
+.btn.g{background:var(--pill);color:var(--ink);border:1px solid var(--line)}.btn.g:hover{background:rgba(255,255,255,.9);opacity:1}.btn.r{background:#8f2433}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:16px 0}
+.st{padding:16px 20px;border:1px solid var(--line);border-radius:20px;background:var(--card);backdrop-filter:blur(10px);text-align:left;transition:background-color .2s,transform .4s var(--ease)}.st:hover{background:#fff;transform:translateY(-3px)}
+.st b{display:block;font-size:3rem;line-height:1;font-weight:700}.st span{color:var(--soft);font-size:.85rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px}
+.card{padding:18px 20px;border:1px solid var(--line);border-radius:20px;background:var(--card);backdrop-filter:blur(10px)}
+.card h3{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--line);font-size:1.5rem;font-weight:700}
+.link{color:var(--soft);font:500 13px var(--sans);text-decoration:underline;text-underline-offset:3px}.link:hover{color:var(--ink)}
+.it{display:flex;gap:12px;align-items:center;width:100%;padding:9px 6px;border-bottom:1px solid var(--line);text-align:left;transition:background-color .2s}.it:last-child{border-bottom:0}.it:hover{background:rgba(12,42,96,.06)}
+.it time{min-width:52px;font-size:1.3rem;font-weight:700}.it span{flex:1;min-width:0}.it b{display:block;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.it small{color:var(--soft);font-size:.8rem}
+.pill{padding:2px 10px;border:1px solid var(--line);border-radius:999px;background:var(--pill);color:var(--soft);font:500 12px/1.5 var(--sans);white-space:nowrap}.pill.gd{border-color:var(--ink);color:var(--ink)}.pill.er{background:var(--ink);border-color:var(--ink);color:#fff}
+.empty{padding:18px 8px;text-align:center;font:italic 500 1.15rem var(--serif);color:var(--soft)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:10px}
+.tile{position:relative;padding:16px 18px;border:1px solid var(--line);border-radius:20px;background:var(--card);backdrop-filter:blur(10px);text-align:left;cursor:pointer;transition:background-color .2s,transform .4s var(--ease)}.tile:hover{background:#fff;transform:translateY(-3px)}
+.tile b{display:block;padding-right:64px;font-size:1.35rem;line-height:1.15;font-weight:700}.tile small{color:var(--soft)}
+.plus{position:absolute;top:14px;right:14px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--pill);font-size:12px;font-weight:500;transition:background-color .2s,color .2s}.plus:hover{background:var(--ink);color:#fff}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}.bar h2{font-size:clamp(1.9rem,4vw,2.6rem);line-height:1.1;font-weight:700}.sp{flex:1}
+.bar input{width:230px;min-width:0;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--pill);color:var(--ink);font:inherit}
+.tw{overflow-x:auto}table{width:100%;min-width:560px;border-collapse:collapse}th{padding:8px 10px;text-align:left;font-size:.75rem;font-weight:600;color:var(--soft);border-bottom:1px solid var(--line)}
+td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}tbody tr{cursor:pointer;transition:background-color .2s}tbody tr:hover{background:rgba(12,42,96,.06)}
+.x2{margin:0 0 12px;color:var(--soft)}
+#mo{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:16px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}#mo.on{opacity:1;visibility:visible}
+#mo .bd{position:absolute;inset:0;background:rgba(12,42,96,.28);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.md{position:relative;display:flex;flex-direction:column;width:min(560px,100%);max-height:88dvh;border:1px solid var(--line);border-radius:24px;background:rgba(255,255,255,.94);transform:translateY(18px);transition:transform .5s var(--ease)}#mo.on .md{transform:none}
+.md header{display:flex;align-items:center;gap:10px;padding:18px 22px 12px;border-bottom:1px solid var(--line)}.md header h3{flex:1;font-size:1.8rem;line-height:1.15;font-weight:700}
+.x{color:var(--soft);font-size:13px;text-decoration:underline;text-underline-offset:3px}.x:hover{color:var(--ink)}
+.mb{padding:18px 22px;overflow:auto}.md footer{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;padding:12px 22px 18px;border-top:1px solid var(--line)}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fg label{display:flex;flex-direction:column;gap:4px;font-size:.8rem;color:var(--soft)}.fg .full{grid-column:1/-1}
+.fg input,.fg select,.fg textarea,.md textarea{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.7);color:var(--ink);font:15px var(--sans)}
+.dl{display:grid;grid-template-columns:130px 1fr;gap:8px 12px}.dl dt{color:var(--soft);font-size:.8rem}.dl dd{word-break:break-word;white-space:pre-wrap}
+#ts{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);transform:translateX(-50%);z-index:70;display:flex;flex-direction:column;gap:8px;align-items:center}
+.toast{padding:10px 22px;border-radius:999px;background:var(--ink);color:#fff;font-weight:500;animation:rise .3s ease both,out .4s 2.4s forwards}
+@media(max-width:899px){.side{transform:translateX(-100%)}body.nav .side{transform:none}.wrap{margin-left:0}.mbtn{display:inline-block}header.top{margin:10px 12px 0;padding-left:1.1rem}header.top small{display:none}main{padding:14px}}
+@media(max-width:600px){#mo{align-items:flex-end;padding:0}.md{width:100%;border-radius:24px 24px 0 0;transform:translateY(100%)}.fg,.dl{grid-template-columns:1fr}.bar input{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#pr{display:none}
+@media print{
+html.imp,html.imp body{background:#fff!important;min-height:0}
+html.imp body>*:not(#pr){display:none!important}
+html.imp #pr{display:block;color:#000;font:10.5pt/1.45 var(--sans)}
+#pr .ph{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:14px;padding-bottom:8px;border-bottom:1.5px solid #000}
+#pr .ph b{display:block;font:italic 700 15pt/1.1 var(--serif)}
+#pr .ph span,#pr .ph time{font-size:9pt;color:#444}
+#pr h1{font-size:21pt;line-height:1.15;font-weight:700;margin-bottom:4px}
+#pr .ps{margin-bottom:12px;color:#444}
+#pr .dl{grid-template-columns:42mm 1fr;gap:7px 14px}
+#pr .dl dt{color:#444}
+#pr pre{white-space:pre-wrap;word-break:break-word;font:9pt/1.4 monospace}
+#pr table{min-width:0;font-size:9pt}
+#pr th{color:#000;border-bottom:1.5px solid #000}
+#pr td{padding:5px 8px;border-bottom:1px solid #bbb}
+#pr thead{display:table-header-group}
+#pr tr{break-inside:avoid}
+}
+</style></head><body>
+<div class="sc" data-a="nav"></div>
+<aside class="side"><div class="brand"><b>Defensoría Civil y Comercial</b><small>Ministerio Público de Misiones</small></div><nav id="nav"></nav></aside>
+<div class="wrap"><header class="top"><button class="gh mbtn" data-a="nav" aria-label="Menú">Menú</button><h1 id="ttl">Panel</h1><small id="clk"></small><button class="gh" data-a="help" aria-label="Ayuda">Ayuda</button><button class="gh" data-a="set" aria-label="Respaldo">Respaldo</button></header><main id="main"></main></div>
+<div id="mo"></div><div id="ts"></div><div id="pr"></div>
+<script>
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const T=iso(new Date()),ad=n=>{const d=new Date();d.setDate(d.getDate()+n);return iso(d)};
+const dl=s=>Math.round((new Date(s+'T00:00')-new Date(T+'T00:00'))/864e5);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fd=s=>s?s.split('-').reverse().join('/'):'—';const $=s=>document.querySelector(s);
+const uid=()=>Math.random().toString(36).slice(2,9);
+const NRO=['nro','N.º'],FE=['fecha','Fecha','date'],EX=['expte','Expediente'],OB=['obs','Observaciones','area'],VE=['vence','Vencimiento','date'];
+const MA=['materia','Materia','select',['Familia','Violencia Familiar','Civil','Penal','Laboral','Administrativo','Paz','Otro']],RE=['responsable','Responsable'],FI=['firma','Firma del Defensor','select',['Sí','No firma']];
+const M={
+dic:{t:'Libro de Dictámenes',i:'',c:['nro','fecha','expte','asunto','responsable'],d:'Dictámenes emitidos por la Defensoría, cargados desde tu archivo: número, expediente, asunto, materia, firma y contenido.',f:[NRO,FE,EX,['asunto','Asunto','text',0,1],MA,FI,RE,['contenido','Contenido','area']]},
+escr:{t:'Libro de Escritos',i:'',c:['fecha','tipo','materia','responsable'],d:'Escritos presentados, con su tipo, materia y quién los realizó. Los datos vienen de tu archivo de escritos.',f:[FE,['tipo','Tipo','select',['Varios','Patrocinio','Asume patrocinio','Vinculación','Demanda','Contesta demanda','Defensor ausente','Recurso','Recurso de revocatoria c/ apelación','Contesta recurso','Otros']],MA,RE,OB]},
+ofi:{t:'Libro de Oficios',i:'',c:['nro','fecha','destinatario','asunto','frespuesta'],d:'Oficios remitidos, con destinatario, asunto y fecha de respuesta cuando la hay.',f:[NRO,FE,EX,['destinatario','Destinatario','text',0,1],['asunto','Asunto'],MA,['frespuesta','Fecha de respuesta','date'],RE,FI]},
+ced:{t:'Libro de Cédulas',i:'',c:['nro','fecha','destinatario','tipo','estado'],d:'Cédulas de notificación: destinatario, domicilio y resultado. Todavía no tiene un archivo de origen, así que se carga a mano.',f:[NRO,FE,EX,['destinatario','Destinatario','text',0,1],['domicilio','Domicilio'],['tipo','Tipo','select',['Notificación','Citación','Traslado']],VE,['estado','Estado','select',['Pendiente','Devuelta','Diligenciada']],OB]},
+act:{t:'Libro de Actas',i:'',c:['nro','fecha','asunto','expte','responsable'],d:'Actas labradas por la Defensoría, con asunto, expediente, firmas y contenido.',f:[NRO,FE,['asunto','Asunto','text',0,1],EX,MA,RE,['secretario','Secretario/a'],FI,['contenido','Contenido','area']]},
+dil:{t:'Registro de Diligencias',i:'',c:['fecha','expte','caratula','diligencia','estado'],d:'Diligencias tomadas de los eventos de cada causa. Las futuras figuran como pendientes y avisan en el panel cuando faltan 3 días o menos.',f:[FE,EX,['caratula','Carátula'],['diligencia','Diligencia','text',0,1],RE,VE,['estado','Estado','select',['Pendiente','En curso','Cumplida']],OB]},
+cej:{t:'Audiencias CeJuMe',i:'',c:['fecha','hora','expte','representado','estado'],cl:['Cumplido','Finalizado','Suspendido'],d:'Audiencias del Centro Judicial de Mediación, cargadas desde tu archivo. Las del día y las próximas se muestran en el panel y en la agenda.',f:[FE,['hora','Hora','time'],['expte','Legajo'],['representado','Representado','text',0,1],['abogado','Abogado/a'],['acuerdo','Acuerdo'],['estado','Estado','select',['Pendiente','Reprogramado','Suspendido','Finalizado','Cumplido']],OB]},
+aud:{t:'Audiencias de causas',i:'',c:['fecha','hora','expte','caratula','estado'],d:'Audiencias tomadas de los eventos de cada causa, incluidas las de Cámara Gesell. Se marcan como realizadas cuando pasa la fecha y también aparecen en la agenda.',f:[FE,['hora','Hora','time'],EX,['caratula','Carátula','text',0,1],['juzgado','Juzgado'],['proceso','Proceso'],['tipo','Tipo','select',['Audiencia','Cámara Gesell']],RE,['nnya','Datos NNyA'],['estado','Estado','select',['Programada','Reprogramada','Suspendida','Realizada']],OB]},
+ate:{t:'Atención al público',i:'',c:['fecha','hora','nombre','tipo','atendio'],d:'Registro de personas atendidas por modalidad, motivo y resultado. El panel cuenta las atenciones de hoy.',f:[FE,['hora','Hora','time'],['nombre','Persona','text',0,1],['dni','DNI'],['telefono','Teléfono'],['tipo','Modalidad','select',['Presencial','WhatsApp','Telefónica']],['atendio','Atendió'],['motivo','Motivo','area'],['estado','Resultado','select',['Pendiente','Derivado','Resuelta']],['notas','Notas','area']]},
+ina:{t:'Inasistencias del personal',i:'',c:['fecha','agente','articulo','dias'],d:'Faltas y licencias del personal con artículo y cantidad de días. El panel muestra quién está ausente hoy, contando días hábiles.',f:[['fecha','Desde','date'],['agente','Agente','text',0,1],['articulo','Artículo'],['dias','Días','number'],OB]}
+};
+/* ── Carga de datos ──────────────────────────────────────────────────────────
+   Lee los JSON exportados desde la MISMA carpeta de este index.html (rutas relativas,
+   nunca externas). Los que no estén en la carpeta se omiten sin error. Cada archivo se
+   adapta (NORM) al modelo de su libro (M); los ids son los del origen, así que los
+   cambios locales (editar/eliminar) siguen vinculados al mismo registro entre cargas. */
+const tx=v=>v==null?'':String(v).trim();
+const sn=s=>tx(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const ops=(k,n)=>M[k].f.find(f=>f[0]==n)[3];
+const opc=(op,v,al={})=>{const x=al[tx(v)]??tx(v);return op.find(o=>sn(o)==sn(x))??x};      // valor → opción canónica del select
+const lst=(j,c)=>Array.isArray(j)?j:Array.isArray(j?.[c])?j[c]:[];
+const arr=v=>v==null||v===''?[]:Array.isArray(v)?v:[v];
+const pl=r=>r&&typeof r.data=='object'&&r.data?{id:r.id,...r.data}:r||{};                   // {id,data:{…}} → plano
+const fh=v=>{if(v==null||v==='')return null;if(typeof v=='object'&&!(v instanceof Date))v=v.iso??(v.seconds!=null?v.seconds*1000:'');const d=new Date(v);return isNaN(d)?null:d};
+const fe=v=>{const s=tx(v);let m;if(/^\d{4}-\d{2}-\d{2}$/.test(s))return s;if(m=s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/))return m[3]+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0');const d=fh(v);return d?iso(d):''};
+const hm=d=>d?String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0'):'';
+const nr=(n,a,f)=>n==null||n===''?'':n+'/'+(tx(a)||fe(f).slice(0,4));
+const fm=v=>opc(FI[3],v,{No:'No firma'});
+const html=s=>tx(s).replace(/<br\s*\/?>|<\/(div|p|li)>/gi,'\n').replace(/<[^>]*>/g,'').replace(/&nbsp;/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&amp;/g,'&').replace(/[ \t]+\n/g,'\n').replace(/\n{2,}/g,'\n').trim();
+const nota=n=>Array.isArray(n)?n.map(x=>(fe(x.fecha)?fd(fe(x.fecha))+' · ':'')+[tx(x.autor),tx(x.texto)].filter(Boolean).join(': ')).join('\n'):tx(n);
+const NORM={
+dic:r=>({id:r.id,nro:nr(r.number,r.year,r.dictamenDate),fecha:fe(r.dictamenDate),expte:tx(r.expediente),asunto:tx(r.subject),materia:opc(MA[3],r.topic),firma:fm(r.firmaDefensor),responsable:tx(r.assignedUser),contenido:r.content??''}),
+escr:r=>({id:r.id,fecha:fe(r.timestamp??r.date),tipo:opc(ops('escr','tipo'),r.type,{rec_rev_c_apelacion:'Recurso de revocatoria c/ apelación'}),materia:opc(MA[3],r.process,{violencia:'Violencia Familiar'}),responsable:tx(r.user),obs:''}),
+ofi:r=>{const c=tx(r.content).replace(/\s+/g,' '),l=c.length>140;                         // a veces `content` es la carta completa: el asunto se acorta y el texto íntegro queda en `contenido`
+return{id:r.id,nro:nr(r.number,r.year,r.remissionDate),fecha:fe(r.remissionDate),expte:tx(r.expediente),destinatario:tx(r.recipient),asunto:l?c.slice(0,140).trimEnd()+'…':c,...(l&&{contenido:tx(r.content)}),materia:opc(MA[3],r.topic),frespuesta:fe(r.responseDate),responsable:tx(r.assignedUser),firma:fm(r.firmaDefensor)}},
+act:r=>({id:r.id??'act_'+r.year+'_'+r.number,nro:nr(r.number,r.year,r.dictamenDate),fecha:fe(r.dictamenDate),asunto:tx(r.subject),expte:tx(r.expediente),materia:opc(MA[3],r.topic),responsable:tx(r.assignedUser),secretario:tx(r.firmaSecretarioNombre),firma:fm(r.firmaDefensor),contenido:r.content??''}),
+cej:r=>({id:r.id,fecha:fe(r.fecha),hora:tx(r.hora),expte:tx(r.legajo),representado:tx(r.representado),abogado:tx(r.abogado),acuerdo:tx(r.acuerdo),estado:opc(ops('cej','estado'),r.estado),obs:tx(r.observaciones)}),
+ate:r=>{const d=fh(r.timestamp??r.fechaEnvio),t=!!r.fechaTurno;                              // un turno agendado cuenta en su día
+return{id:r.id,fecha:t?fe(r.fechaTurno):fe(d),hora:tx(t?r.horarioTurno:r.time)||(t?'':hm(d)),nombre:tx(r.personName||r.nombre),dni:tx(r.dni),telefono:tx(r.phone||r.telefono),tipo:opc(ops('ate','tipo'),r.type),atendio:tx(r.assignedUser||r.responsable),motivo:tx(r.description)||tx(r.mensaje)+(r.tramite?' ('+tx(r.tramite)+')':''),estado:opc(ops('ate','estado'),r.estado),notas:nota(r.notas)}},
+ina:r=>({id:r.id,fecha:fe(r.inicio),agente:tx(r.nombre),articulo:tx(r.articulo),dias:r.dias??'',obs:''})};
+function eventos(j){const o={aud:[],dil:[]},vis=new Set(),cs=j?.causas&&!Array.isArray(j.causas)?Object.values(j.causas).flat():lst(j,'causas');
+const put=(k,id,x)=>{if(!vis.has(k+id)){vis.add(k+id);o[k].push({id,...x,au:1})}};                // au: estado y vencimiento se calculan solos por fecha
+for(const c of cs){const b={expte:tx(c.numCausa),caratula:tx(c.caratula),responsable:tx(c.usuarioAsignado),obs:html(c.observaciones)},a={...b,juzgado:tx(c.juzgado),proceso:tx(c.tipoProceso)};
+const ges=arr(c.audienciaGesell).map(fh).filter(Boolean),gk=new Set(ges.map(d=>d.getTime()));
+for(const v of arr(c.audiencias)){const d=fh(v);if(d&&!gk.has(d.getTime()))put('aud',c.id+'_a'+d.getTime(),{...a,fecha:iso(d),hora:hm(d),tipo:'Audiencia',nnya:tx(c.datosNnya)})}
+for(const d of ges)put('aud',c.id+'_g'+d.getTime(),{...a,fecha:iso(d),hora:hm(d),tipo:'Cámara Gesell',nnya:tx(c.nnyaGesell)||tx(c.datosNnya)});
+for(const v of arr(c.diligencias)){const d=fh(v?.fecha);if(d)put('dil',c.id+'_d'+d.getTime(),{...b,fecha:iso(d),diligencia:tx(v.detalle)})}}
+return o}
+const por=(k,c)=>j=>({[k]:lst(j,c).map(pl).map(NORM[k])});
+const FUENTES={'dictamenes.json':por('dic'),'escritos.json':por('escr'),'oficios.json':por('ofi'),'actas.json':por('act'),'cejume.json':por('cej'),'atencion.json':por('ate','records'),'faltas-licencias.json':por('ina','registros'),'eventos.json':eventos};
+const uniq=l=>{const v=new Set();return l.map((r,i)=>{let id=tx(r.id);if(!id||v.has(id))id=(id||'r')+'_'+i;v.add(id);return{...r,id}})};
+let SEED={};
+async function leer([nom,armar]){try{const r=await fetch('./'+nom,{cache:'no-store'});if(!r.ok)return{nom};return{nom,d:armar(JSON.parse(await r.text()))}}catch(e){return{nom}}}
+async function cargar(){$('#main').innerHTML='<p class="empty">Cargando registros…</p>';navR();
+const res=await Promise.all(Object.entries(FUENTES).map(leer)),s={};for(const k in M)s[k]=[];
+res.forEach(x=>{for(const k in x.d||{})s[k]=s[k].concat(x.d[k])});for(const k in s)s[k]=uniq(s[k]);
+const falta=res.filter(x=>!x.d).map(x=>x.nom);SEED=s;for(const x in C)delete C[x];
+if(falta.length==res.length)return fallo();render();if(falta.length)toast('Sin cargar: '+falta.join(', '))}
+function fallo(){const f=location.protocol=='file:';$('#ttl').textContent='Registros';$('#main').innerHTML=`<section class="hero"><h2>No se encontraron archivos de datos</h2><div class="x2" style="max-width:560px">Esta página lee, de su misma carpeta, estos archivos: ${Object.keys(FUENTES).join(', ')}.<br>${f?'La página se abrió directo desde el disco y el navegador no permite leer los archivos vecinos. Publicá la carpeta (por ejemplo con GitHub Pages) o abrila con un servidor local para que cargue automáticamente.':'Verificá que estén en la misma carpeta que esta página.'}</div><div class="qa"><button class="btn" data-a="retry">Reintentar</button></div></section>`}
+const ARCHIVO_DATOS='datos.json';                                                          // solo nombre de la copia completa que descarga “Respaldo”
+function exportar(){const o={};for(const k in M){const del=new Set(O.del[k]||[]),mod=O.mod[k]||{},ids=new Set((SEED[k]||[]).map(r=>r.id));o[k]=[...(SEED[k]||[]).filter(r=>!del.has(r.id)).map(r=>mod[r.id]?{...r,...mod[r.id]}:r),...(O.add[k]||[]).filter(r=>!ids.has(r.id))]}
+const t='{\n'+Object.keys(o).map(k=>JSON.stringify(k)+':[\n'+o[k].map(r=>JSON.stringify(r)).join(',\n')+'\n]').join(',\n')+'\n}\n',a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'application/json'}));a.download=ARCHIVO_DATOS;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);toast('datos.json descargado')}
+const pillT=n=>n<0?`Vencido hace ${-n} d`:n==0?'Hoy':n==1?'Mañana':`En ${n} días`;
+function printDoc(title,sub,html,land){$('#pg')?.remove();const s=document.createElement('style');s.id='pg';s.textContent=`@page{size:A4 ${land?'landscape':'portrait'};margin:14mm}`;document.head.append(s);
+$('#pr').innerHTML=`<div class="ph"><div><b>Defensoría Civil y Comercial</b><span>Ministerio Público de Misiones</span></div><time>Impreso el ${esc(new Date().toLocaleString('es-AR',{dateStyle:'long',timeStyle:'short'}))}</time></div><h1>${title}</h1>${sub?`<p class="ps">${sub}</p>`:''}${html}`;
+document.documentElement.classList.add('imp');setTimeout(()=>window.print(),60)}
+addEventListener('afterprint',()=>{document.documentElement.classList.remove('imp');$('#pr').innerHTML='';$('#pg')?.remove()});
+function printModal(){const md=$('#mo .md');if(!md)return;const fm=md.querySelector('#fm');let h;
+if(fm)h='<dl class="dl">'+[...fm.querySelectorAll('label')].map(l=>{const c=l.querySelector('input,select,textarea');let v=c.tagName=='SELECT'?(c.selectedOptions[0]||{}).text:c.value;if(c.type=='date')v=fd(v);return`<dt>${esc(l.firstChild.textContent.replace(/\s*\*$/,''))}</dt><dd>${esc(v)||'—'}</dd>`}).join('')+'</dl>';
+else{const b=md.querySelector('.mb').cloneNode(true),live=[...md.querySelectorAll('.mb textarea')];b.querySelectorAll('textarea').forEach((t,i)=>{const p=document.createElement('pre');p.textContent=live[i].value;t.replaceWith(p)});h=b.innerHTML}
+printDoc(md.querySelector('h3').innerHTML,md.dataset.sub,h,false)}
+const tabla=(cols,rows)=>rows.length?`<table><thead><tr>${cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)||'—'}</td>`).join('')}</tr>`).join('')}</tbody></table>`:'<p class="empty">No hay registros para imprimir.</p>';
+const cnt=(n,s)=>n+' '+s+(n==1?'':'s');
+function printTab(v){
+if(M[v]){const m=M[v],all=fil(v),q=S.q.trim(),fs=m.c.map(c=>m.f.find(f=>f[0]==c));printDoc(m.t,cnt(all.length,'registro')+(q?` · Filtro: «${esc(q)}»`:''),tabla(fs.map(f=>f[1]),all.map(x=>fs.map(f=>f[2]=='date'?fd(x[f[0]]):x[f[0]]))),true)}
+else if(v=='agenda'){const a=auds();printDoc('Audiencias del día y próximas',cnt(a.length,'audiencia'),tabla(['Fecha','Hora','Origen','Expte. / Legajo','Carátula / Representado','Juzgado / Abogado','Estado'],a.map(r=>[fd(r.fecha),r.hora,r._k=='cej'?'CeJuMe':'Causa',r.expte,r.caratula||r.representado,r.juzgado||r.abogado,r.estado])),true)}
+else if(v=='venc'){const a=venc();printDoc('Vencimientos en 3 días',cnt(a.length,'vencimiento'),tabla(['Vence','Plazo','Registro','Detalle','Expte.'],a.map(({k,r,n})=>[fd(r.vence),pillT(n),M[k].t,ttl(r),r.expte])),true)}}
+const QC=new WeakMap(),qs=r=>{let s=QC.get(r);if(s==null){s=Object.values(r).join(' ').toLowerCase();QC.set(r,s)}return s};
+let O;try{O=JSON.parse(localStorage.getItem('dcc2'))}catch(e){}O=O&&typeof O=='object'?O:{};['add','mod','del'].forEach(x=>O[x]=O[x]||{});
+const save=()=>{try{localStorage.setItem('dcc2',JSON.stringify(O))}catch(e){}};
+const C={};
+function build(k){const del=new Set(O.del[k]||[]),mod=O.mod[k]||{},ids=new Set((SEED[k]||[]).map(r=>r.id));return[...(SEED[k]||[]).filter(r=>!del.has(r.id)).map(r=>{const m=mod[r.id];if(r.au&&!(m&&m.estado)){const p=r.fecha<T;r={...r,...(k=='aud'?{estado:p?'Realizada':'Programada'}:{estado:p?'Cumplida':'Pendiente',vence:p?'':r.fecha})}}return m?{...r,...m}:r}),...(O.add[k]||[]).filter(r=>!ids.has(r.id))]}
+const rows=k=>C[k]||(C[k]=build(k));
+const sig=k=>{const y=new Date().getFullYear();return(Math.max(0,...rows(k).filter(r=>String(r.nro).endsWith('/'+y)).map(r=>parseInt(r.nro)||0))+1)+'/'+y};
+function add(k,d){const r={id:uid(),...d};(O.add[k]||(O.add[k]=[])).push(r);rows(k).push(r);save()}
+function upd(k,id,d){const r=rows(k).find(x=>x.id==id);Object.assign(r,d);QC.delete(r);if(!(O.add[k]||[]).includes(r)){const m=O.mod[k]||(O.mod[k]={});m[id]=Object.assign(m[id]||{},d)}save()}
+function rem(k,id){C[k]=rows(k).filter(x=>x.id!=id);O.add[k]=(O.add[k]||[]).filter(x=>x.id!=id);if((SEED[k]||[]).some(x=>x.id==id))(O.del[k]||(O.del[k]=[])).push(id);save()}
+const closed=(k,r)=>{if(M[k].cl)return M[k].cl.includes(r.estado);const f=M[k].f.find(x=>x[0]=='estado');return f&&r.estado==f[3].at(-1)};
+const ttl=r=>r.caratula||r.asunto||r.representado||r.destinatario||r.diligencia||r.nombre||r.agente||r.expte||r.tipo||'—';
+const venc=()=>{const o=[];for(const k in M)if(M[k].f.some(f=>f[0]=='vence'))rows(k).forEach(r=>{if(r.vence&&!closed(k,r)&&dl(r.vence)<=3)o.push({k,r,n:dl(r.vence)})});return o.sort((a,b)=>a.n-b.n)};
+const auds=()=>[...rows('cej').map(r=>({...r,_k:'cej'})),...rows('aud').map(r=>({...r,_k:'aud'}))].filter(r=>r.fecha==T||(r.fecha>T&&!closed(r._k,r)&&!/suspend/i.test(r.estado))).sort((a,b)=>(a.fecha+(a.hora||'')).localeCompare(b.fecha+(b.hora||'')));
+const pill=n=>n<0?`<i class="pill er">Vencido hace ${-n} d</i>`:n==0?'<i class="pill er">Hoy</i>':n==1?'<i class="pill gd">Mañana</i>':`<i class="pill">En ${n} días</i>`;
+const audL=a=>a.length?a.map(r=>`<button class="it" data-a="open" data-v="${r._k}|${r.id}"><time>${esc(r.hora)||'—'}</time><span><b>${esc(r.caratula||r.representado)}</b><small>${esc(r.expte)} · ${r._k=='cej'?'CeJuMe':'Causa'}${r.juzgado?' · '+esc(r.juzgado):''}${r.abogado?' · '+esc(r.abogado):''}</small></span>${r.fecha==T?`<i class="pill ${closed(r._k,r)?'':'gd'}">${closed(r._k,r)?esc(r.estado):'Hoy'}</i>`:pill(dl(r.fecha))}</button>`).join(''):'<p class="empty">No hay audiencias para mostrar.</p>';
+const venL=a=>a.length?a.map(({k,r,n})=>`<button class="it" data-a="open" data-v="${k}|${r.id}"><span><b>${esc(ttl(r))}</b><small>${M[k].t}${r.expte?' · '+esc(r.expte):''}</small></span>${pill(n)}</button>`).join(''):'<p class="empty">Sin vencimientos próximos.</p>';
+const fin=(s,n)=>{const d=new Date(s+'T00:00');while(--n>0){do d.setDate(d.getDate()+1);while(d.getDay()%6==0)}return d};
+const ausHoy=()=>rows('ina').filter(r=>{if(!r.fecha)return false;const t=new Date(T+'T00:00');return t>=new Date(r.fecha+'T00:00')&&t<=fin(r.fecha,+r.dias||1)}).length;
+const S={v:'panel',q:'',n:100};
+function panel(){const h=new Date().getHours(),a=auds(),v=venc(),hoy=a.filter(r=>r.fecha==T).length;
+const st=[['Audiencias hoy',hoy,'agenda',''],['Vencen en 3 días',v.length,'venc',v.length?'e':''],['Atenciones hoy',rows('ate').filter(r=>r.fecha==T).length,'ate','w'],['Personal ausente hoy',ausHoy(),'ina','w']];
+return `<section class="hero"><div><h2>${h<12?'Buen día':h<20?'Buenas tardes':'Buenas noches'}, equipo</h2><p>${new Date().toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}</p></div><div class="qa"><button class="btn" data-a="new" data-v="dic">Nuevo dictamen</button><button class="btn" data-a="new" data-v="cej">Nueva audiencia</button><button class="btn" data-a="new" data-v="ate">Nueva atención</button></div></section>
+<div class="stats">${st.map(s=>`<button class="st ${s[3]}" data-a="go" data-v="${s[2]}"><b data-n="${s[1]}">0</b><span>${s[0]}</span></button>`).join('')}</div>
+<div class="cols"><article class="card"><h3>Audiencias de hoy y próximas<button class="link" data-a="go" data-v="agenda">Ver agenda</button></h3>${audL(a.slice(0,6))}</article>
+<article class="card"><h3>Vencimientos en 3 días<button class="link" data-a="go" data-v="venc">Ver todos</button></h3>${venL(v.slice(0,6))}</article></div>
+<h3 style="margin-top:22px">Libros y registros</h3><div class="tiles">${Object.keys(M).map(k=>`<div class="tile" role="button" tabindex="0" data-a="go" data-v="${k}"><b>${M[k].t}</b><small>${rows(k).length} registros</small><button class="plus" data-a="new" data-v="${k}" aria-label="Nuevo en ${M[k].t}">Nuevo</button></div>`).join('')}</div>`}
+function agenda(){const a=auds();return `<div class="bar"><h2>Audiencias del día y próximas</h2><span class="sp"></span><button class="gh" data-a="ptab" data-v="agenda">Imprimir tabla</button><button class="btn" data-a="new" data-v="cej">Nueva audiencia</button></div><div class="cols"><article class="card"><h3>Hoy</h3>${audL(a.filter(r=>r.fecha==T))}</article><article class="card"><h3>Próximas</h3>${audL(a.filter(r=>r.fecha>T).slice(0,80))}</article></div>`}
+function vencV(){return `<div class="bar"><h2>Vencimientos en 3 días</h2><span class="sp"></span><button class="gh" data-a="ptab" data-v="venc">Imprimir tabla</button></div><p class="x2">Incluye lo vencido y lo que vence dentro de los próximos 3 días, en dictámenes, escritos, oficios, cédulas y diligencias que aún no están cerrados.</p><article class="card">${venL(venc())}</article>`}
+const fmt=(f,v,k,r)=>{const key=f[0];if(f[2]=='date')return key=='vence'&&v&&!closed(k,r)&&dl(v)<=3?`<span class="pill er">${fd(v)}</span>`:fd(v);if(key=='estado'||key=='justif')return v?`<span class="pill ${closed(k,r)||v=='Justificada'?'':'gd'}">${esc(v)}</span>`:'—';return esc(v)||'—'};
+const fil=k=>{const q=S.q.toLowerCase();return rows(k).filter(x=>!q||qs(x).includes(q)).sort((a,b)=>((b.fecha||'')+(b.hora||'')).localeCompare((a.fecha||'')+(a.hora||'')))};
+function tbody(k){const m=M[k],all=fil(k),r=all.slice(0,S.n);
+return r.length?r.map(x=>`<tr data-a="open" data-v="${k}|${x.id}">${m.c.map(c=>`<td>${fmt(m.f.find(f=>f[0]==c),x[c],k,x)}</td>`).join('')}</tr>`).join('')+(all.length>r.length?`<tr><td colspan="9"><button class="link" data-a="more">Mostrar 100 más (${r.length} de ${all.length})</button></td></tr>`:''):`<tr><td colspan="9" class="empty">No hay registros para mostrar. Usá “Nuevo registro” para cargar uno.</td></tr>`}
+function book(k){const m=M[k];return `<div class="bar"><h2>${m.t}</h2><button class="gh" data-a="info" data-v="${k}" aria-label="Información">Información</button><button class="gh" data-a="ptab" data-v="${k}">Imprimir tabla</button><span class="sp"></span><input id="q" placeholder="Buscar…" aria-label="Buscar" value="${esc(S.q)}"><button class="btn" data-a="new" data-v="${k}">Nuevo registro</button></div><div class="card tw"><table><thead><tr>${m.c.map(c=>`<th>${m.f.find(f=>f[0]==c)[1]}</th>`).join('')}</tr></thead><tbody id="tb">${tbody(k)}</tbody></table></div>`}
+function navR(){const n=venc().length;$('#nav').innerHTML=[['panel','','Panel'],['agenda','','Audiencias del día'],['venc','','Vencimientos',n]].map(x=>`<button class="nv ${S.v==x[0]?'on':''}" data-a="go" data-v="${x[0]}">${x[2]}${x[3]?`<em>${x[3]}</em>`:''}</button>`).join('')+'<div class="sep"></div>'+Object.keys(M).map(k=>`<button class="nv ${S.v==k?'on':''}" data-a="go" data-v="${k}">${M[k].t}</button>`).join('')}
+function render(){const m=$('#main'),v=S.v;m.innerHTML=M[v]?book(v):{panel,agenda,venc:vencV}[v]();$('#ttl').textContent=M[v]?M[v].t:{panel:'Panel de control',agenda:'Agenda de audiencias',venc:'Vencimientos'}[v];navR();m.classList.remove('in');void m.offsetWidth;m.classList.add('in');
+m.querySelectorAll('[data-n]').forEach(el=>{const n=+el.dataset.n;let s=null;const f=t=>{s??=t;const p=Math.min((t-s)/700,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));p<1&&requestAnimationFrame(f)};requestAnimationFrame(f)})}
+function modal(h,b,ft='',o={}){$('#mo').innerHTML=`<div class="bd" data-a="x"></div><div class="md" role="dialog" aria-modal="true" data-sub="${esc(o.sub||'')}"><header><h3>${h}</h3>${o.np?'':'<button class="x" data-a="pm">Imprimir</button>'}<button class="x" data-a="x" aria-label="Cerrar">Cerrar</button></header><div class="mb">${b}</div>${ft?`<footer>${ft}</footer>`:''}</div>`;$('#mo').classList.add('on')}
+const closeM=()=>$('#mo').classList.remove('on');
+function toast(t){const e=document.createElement('div');e.className='toast';e.textContent=t;$('#ts').append(e);setTimeout(()=>e.remove(),2900)}
+function form(k,id){const m=M[k],r=id?rows(k).find(x=>x.id==id):{fecha:T,nro:sig(k),hora:new Date().toTimeString().slice(0,5)};
+const inp=f=>{const[n,l,t='text',o=[],q]=f,v=r[n]??'';return `<label class="${t=='area'?'full':''}">${l}${q?' *':''}${t=='select'?`<select name="${n}">${o.map(x=>`<option${x==v?' selected':''}>${x}</option>`).join('')}</select>`:t=='area'?`<textarea name="${n}" rows="3">${esc(v)}</textarea>`:`<input name="${n}" type="${t}" value="${esc(v)}"${q?' required':''}${t=='number'?' min="1"':''}>`}</label>`};
+return `<form id="fm" data-k="${k}" data-id="${id||''}"><div class="fg">${m.f.map(inp).join('')}</div></form>`}
+function open(k,id){const m=M[k],r=rows(k).find(x=>x.id==id);if(!r)return;const f=m.f.find(x=>x[0]=='estado');
+modal(esc(ttl(r)),`<dl class="dl">${m.f.map(f=>`<dt>${f[1]}</dt><dd>${f[2]=='date'?fd(r[f[0]]):esc(r[f[0]])||'—'}</dd>`).join('')}</dl>`,`<button class="btn r" data-a="del" data-v="${k}|${id}">Eliminar</button>${f&&!closed(k,r)?`<button class="btn g" data-a="done" data-v="${k}|${id}">Marcar ${esc(f[3].at(-1).toLowerCase())}</button>`:''}<button class="btn" data-a="edit" data-v="${k}|${id}">Editar</button>`,{sub:M[k].t})}
+function nuevo(k,id){modal((id?'Editar':'Nuevo')+' · '+M[k].t,form(k,id),`<button class="btn g" data-a="x">Cancelar</button><button class="btn" type="submit" form="fm">Guardar</button>`)}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-a]');if(!t)return;const a=t.dataset.a,v=t.dataset.v||'',[k,id]=v.split('|');
+if(a=='go'){S.v=v;S.q='';S.n=100;document.body.classList.remove('nav');render();scrollTo({top:0,behavior:'smooth'})}
+else if(a=='nav')document.body.classList.toggle('nav');
+else if(a=='new')nuevo(v);else if(a=='edit')nuevo(k,id);else if(a=='open')open(k,id);
+else if(a=='x')closeM();else if(a=='pm')printModal();else if(a=='ptab')printTab(v);else if(a=='retry')cargar();else if(a=='exp')exportar();else if(a=='more'){S.n+=100;$('#tb').innerHTML=tbody(S.v)}
+else if(a=='info')modal(M[v].t,`<p>${M[v].d}</p><p class="x2" style="margin-top:12px">Tocá cualquier fila para ver el detalle, editarla o eliminarla.</p>`,'<button class="btn" data-a="x">Entendido</button>');
+else if(a=='help')modal('Cómo usar el sistema',`<p>El <b>Panel</b> resume lo urgente: audiencias de hoy, vencimientos de los próximos 3 días, atenciones y ausencias.</p><p style="margin-top:10px">Cada libro tiene su propio registro: cargá, buscá, editá y cerrá ítems. Los vencimientos se calculan solos a partir del campo “Vencimiento”.</p><p style="margin-top:10px">Los registros se cargan desde los archivos JSON de la misma carpeta (dictámenes, escritos, oficios, actas, atención, CeJuMe, faltas y licencias, eventos); lo que agregues o cambies se guarda en este navegador. Usá “Respaldo” para guardar una copia o descargar una copia completa.</p><p style="margin-top:10px">Cada ventana tiene un botón “Imprimir” y cada tabla, “Imprimir tabla”.</p>`,'<button class="btn" data-a="x">Cerrar</button>');
+else if(a=='del')modal('¿Eliminar registro?','<p>Esta acción no se puede deshacer.</p>',`<button class="btn g" data-a="x">Cancelar</button><button class="btn r" data-a="kill" data-v="${v}">Sí, eliminar</button>`,{np:1});
+else if(a=='kill'){rem(k,id);closeM();toast('Registro eliminado');render()}
+else if(a=='done'){const e=M[k].f.find(x=>x[0]=='estado')[3].at(-1);upd(k,id,{estado:e});closeM();toast('Marcado como '+e.toLowerCase());render()}
+else if(a=='th'){const r=document.documentElement,d=r.dataset.theme?r.dataset.theme=='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark'}
+else if(a=='set')modal('Respaldo de cambios',`<p class="x2">Los registros se leen de los archivos JSON de la misma carpeta. Este respaldo guarda solo lo que agregues, edites o elimines: copialo para resguardarlo y pegalo para restaurarlo, o descargá una copia completa con tus cambios.</p><textarea id="bk" rows="7">${esc(JSON.stringify(O))}</textarea>`,`<button class="btn g" data-a="clr">Descartar cambios</button><button class="btn g" data-a="exp">Descargar datos.json</button><button class="btn g" data-a="rs">Restaurar</button><button class="btn" data-a="cp">Copiar</button>`);
+else if(a=='cp'){const b=$('#bk');b.select();try{document.execCommand('copy')}catch(x){}toast('Respaldo copiado')}
+else if(a=='rs'){try{const j=JSON.parse($('#bk').value);if(!j||typeof j!='object')throw 0;O={add:{},mod:{},del:{},...j};for(const x in C)delete C[x];save();closeM();render();toast('Cambios restaurados')}catch(x){toast('El texto no es un respaldo válido')}}
+else if(a=='clr'){O={add:{},mod:{},del:{}};for(const x in C)delete C[x];save();closeM();render();toast('Cambios descartados')}});
+document.addEventListener('submit',e=>{e.preventDefault();const f=e.target,k=f.dataset.k,id=f.dataset.id,d=Object.fromEntries(new FormData(f));if(id)upd(k,id,d);else add(k,d);closeM();toast(id?'Cambios guardados':'Registro guardado');render()});
+document.addEventListener('input',e=>{if(e.target.id=='q'){S.q=e.target.value;S.n=100;$('#tb').innerHTML=tbody(S.v)}});
+document.addEventListener('keydown',e=>{if(e.key=='Escape')closeM();if((e.key=='Enter'||e.key==' ')&&e.target.classList.contains('tile')){e.preventDefault();e.target.click()}});
+const clk=()=>$('#clk').innerHTML=new Date().toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit'})+'<br>Defensoría Civil y Comercial';
+clk();setInterval(clk,30000);cargar();
+</script></body></html>
