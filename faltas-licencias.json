@@ -1,9 +1,9 @@
 {
   "app": "faltas-licencias",
   "version": 1,
-  "exportedAt": "2026-11-30T22:23:04.334Z",
+  "exportedAt": "2026-12-10T21:04:53.714Z",
   "origen": "firebase",
-  "total": 181,
+  "total": 183,
   "registros": [
     {
       "articulo": "art 295",
@@ -604,6 +604,14 @@
       "id": "id5ef4afd82ae378",
       "inicio": "2026-08-05",
       "nombre": "Escobar Monica Graciela"
+    },
+    {
+      "articulo": "art 272",
+      "color": "#cc0000",
+      "dias": 1,
+      "id": "id609a75c69bd498",
+      "inicio": "2026-12-09",
+      "nombre": "Pablos Patricia"
     },
     {
       "articulo": "295",
@@ -1219,6 +1227,14 @@
       "dias": 1,
       "id": "idccf3b8ccb2ec08",
       "inicio": "2026-05-04",
+      "nombre": "Gonzalez Alberto Misael"
+    },
+    {
+      "articulo": "art 293",
+      "color": "#f57900",
+      "dias": 12,
+      "id": "idcd8d851c4ad578",
+      "inicio": "2027-03-01",
       "nombre": "Gonzalez Alberto Misael"
     },
     {

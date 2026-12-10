@@ -1,6 +1,6 @@
 {
   "path": "atencion",
-  "exportedAt": "2026-12-04T23:42:26.903Z",
+  "exportedAt": "2026-12-10T21:01:42.639Z",
   "records": [
     {
       "id": "-OZnFobqAaWG1Ta6mrQw",
@@ -41862,6 +41862,258 @@
         "type": "presencial"
       },
       "timestamp": 1796395137586
+    },
+    {
+      "id": "-P8PIkdGjoq_Ux9yKHQ0",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Ferreyra Elena Concepcion",
+        "phone": "",
+        "time": "07:17",
+        "timestamp": 1796811459248,
+        "type": "whatsapp"
+      },
+      "timestamp": 1796811459248
+    },
+    {
+      "id": "-P8PkSe8DFM5xsmbT9Wp",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "art. 42",
+        "dni": "11111111",
+        "personName": "talavera recalde bibiana ",
+        "phone": "",
+        "time": "09:23",
+        "timestamp": 1796818983712,
+        "type": "presencial"
+      },
+      "timestamp": 1796818983712
+    },
+    {
+      "id": "-P8Pkaq8-BBULW9yjBgw",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "demanda de alimentos",
+        "dni": "11111111",
+        "personName": "Godoy Maria Alejandra",
+        "phone": "",
+        "time": "09:23",
+        "timestamp": 1796819021345,
+        "type": "presencial"
+      },
+      "timestamp": 1796819021345
+    },
+    {
+      "id": "-P8Q63DXD-5dHoRw_ZFO",
+      "data": {
+        "assignedUser": "Martinis Carlos Esteban",
+        "description": "Incumplimiento de acuerdo homologado ",
+        "dni": "31880492",
+        "personName": "Maria Alejandra GODOY",
+        "phone": "",
+        "time": "11:01",
+        "timestamp": 1796824908806,
+        "type": "presencial"
+      },
+      "timestamp": 1796824908806
+    },
+    {
+      "id": "-P8QFg7hrX-QZxzf-6Ps",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "violencia familiar",
+        "dni": "11111111",
+        "personName": "rojas miguel angel",
+        "phone": "",
+        "time": "11:43",
+        "timestamp": 1796827431581,
+        "type": "presencial"
+      },
+      "timestamp": 1796827431581
+    },
+    {
+      "id": "-P8QKyFhdBakpxo8aReK",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Rodriguez Miriam",
+        "phone": "",
+        "time": "12:06",
+        "timestamp": 1796828816533,
+        "type": "telefonica"
+      },
+      "timestamp": 1796828816533
+    },
+    {
+      "id": "-P8USmH-rukr71sXFUnE",
+      "data": {
+        "assignedUser": "Bazante Nadia Romina",
+        "description": "",
+        "dni": "11111111",
+        "personName": "FERRADAS MARIA DE LOS ANGELES ",
+        "phone": "",
+        "time": "07:19",
+        "timestamp": 1796897973477,
+        "type": "whatsapp"
+      },
+      "timestamp": 1796897973477
+    },
+    {
+      "id": "-P8USszQyCqj60sQ0PIt",
+      "data": {
+        "assignedUser": "Bazante Nadia Romina",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Cabrera  juan ",
+        "phone": "",
+        "time": "07:20",
+        "timestamp": 1796898000961,
+        "type": "whatsapp"
+      },
+      "timestamp": 1796898000961
+    },
+    {
+      "id": "-P8UT-gy_8dRlb1d9HtP",
+      "data": {
+        "assignedUser": "Bazante Nadia Romina",
+        "description": "",
+        "dni": "11111111",
+        "personName": "MANFREDINI CLAUDIA  (09/12/2026)",
+        "phone": "",
+        "time": "07:20",
+        "timestamp": 1796898032548,
+        "type": "presencial"
+      },
+      "timestamp": 1796898032548
+    },
+    {
+      "id": "-P8U_Rk1-VGA421GqQ2O",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "adjunta terapia",
+        "dni": "11111111",
+        "personName": "narciso rivero",
+        "phone": "",
+        "time": "07:53",
+        "timestamp": 1796899982480,
+        "type": "presencial"
+      },
+      "timestamp": 1796899982480
+    },
+    {
+      "id": "-P8UiomNxh4HVBRrXQIU",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "Se cita para notificarse de la Resolucion alimentos provisorios",
+        "dni": "11111111",
+        "personName": "Makarchuk Gabriela Alejandra",
+        "phone": "",
+        "time": "08:34",
+        "timestamp": 1796902440214,
+        "type": "whatsapp"
+      },
+      "timestamp": 1796902440214
+    },
+    {
+      "id": "-P8UzmdVwmOfpQTdeUO9",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "expte 24128/2021",
+        "dni": "46601103",
+        "personName": "AMADO MILAGROS ABRIL",
+        "phone": "(+54)3764705941",
+        "time": "09:48",
+        "timestamp": 1796906887894,
+        "type": "presencial"
+      },
+      "timestamp": 1796906887894
+    },
+    {
+      "id": "-P8V1WWEVy_x5CenZrc4",
+      "data": {
+        "assignedUser": "Bazante Nadia Romina",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Martinez Ricardo José",
+        "phone": "",
+        "time": "10:00",
+        "timestamp": 1796907604186,
+        "type": "presencial"
+      },
+      "timestamp": 1796907604186
+    },
+    {
+      "id": "-P8V1bNwPRqpSpyDefgQ",
+      "data": {
+        "assignedUser": "Bazante Nadia Romina",
+        "description": "",
+        "dni": "11111111",
+        "personName": "FERRADAS MARIA DE LOS ANGELES ",
+        "phone": "",
+        "time": "10:00",
+        "timestamp": 1796907628232,
+        "type": "whatsapp"
+      },
+      "timestamp": 1796907628232
+    },
+    {
+      "id": "-P8VAcbw_Xb57ygjHKdU",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "filiación",
+        "dni": "11111111",
+        "personName": "Samaniego Ramon y Rosa Gauto",
+        "phone": "",
+        "time": "10:39",
+        "timestamp": 1796909992583,
+        "type": "presencial"
+      },
+      "timestamp": 1796909992583
+    },
+    {
+      "id": "-P8VAmKfClWntOB1I-35",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "escrito presentación VF",
+        "dni": "11111111",
+        "personName": "Lachowski Inés Teresita",
+        "phone": "",
+        "time": "10:40",
+        "timestamp": 1796910032374,
+        "type": "presencial"
+      },
+      "timestamp": 1796910032374
+    },
+    {
+      "id": "-P8VK5THHUctgDgzjgId",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Alegre Morel Angelica",
+        "phone": "",
+        "time": "11:21",
+        "timestamp": 1796912474116,
+        "type": "whatsapp"
+      },
+      "timestamp": 1796912474116
+    },
+    {
+      "id": "-P8VNB2sA0zsp5g8JfWA",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "ROLDAN MIRIAN DALILA",
+        "phone": "",
+        "time": "11:34",
+        "timestamp": 1796913283434,
+        "type": "whatsapp"
+      },
+      "timestamp": 1796913283434
     }
   ]
 }
