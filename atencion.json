@@ -1,6 +1,6 @@
 {
   "path": "atencion",
-  "exportedAt": "2026-12-10T21:01:42.639Z",
+  "exportedAt": "2026-12-11T20:34:00.753Z",
   "records": [
     {
       "id": "-OZnFobqAaWG1Ta6mrQw",
@@ -42114,6 +42114,160 @@
         "type": "whatsapp"
       },
       "timestamp": 1796913283434
+    },
+    {
+      "id": "-P8ZjD1Ojcaf4nRzre84",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Di Rago Nigra Ludmila Elena",
+        "phone": "",
+        "time": "07:53",
+        "timestamp": 1796986429686,
+        "type": "whatsapp"
+      },
+      "timestamp": 1796986429686
+    },
+    {
+      "id": "-P8ZpH7YONs9rCt7uW4_",
+      "data": {
+        "assignedUser": "Riveros Patricia Soledad",
+        "description": "EXPTE Nº 28792/2026. Se le otorgó la guarda provisoria  de su hermano menor a nuestra cliente, se debe corregir la resolución y se le entregó oficio de debe presentar al IPS",
+        "dni": "45450637",
+        "personName": "Quintana Valentina",
+        "phone": "(+54)3764508081",
+        "time": "08:20",
+        "timestamp": 1796988019330,
+        "type": "presencial"
+      },
+      "timestamp": 1796988019330
+    },
+    {
+      "id": "-P8_2Z6S5LZGaPeitZn8",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "23962188",
+        "personName": "BRITEZ RAUL",
+        "phone": "(+54)3764536598",
+        "time": "09:22",
+        "timestamp": 1796991763349,
+        "type": "whatsapp"
+      },
+      "timestamp": 1796991763349
+    },
+    {
+      "id": "-P8_CZyt8G6duLqO4lqK",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "Contestación de juicio de alimentos",
+        "dni": "24985378",
+        "personName": "DOMINGUEZ CARLOS ALBERTO",
+        "phone": "(+54)3765108794",
+        "time": "10:06",
+        "timestamp": 1796994388337,
+        "type": "presencial"
+      },
+      "timestamp": 1796994388337
+    },
+    {
+      "id": "-P8_IV6knzREMoeQvyUU",
+      "data": {
+        "assignedUser": "Bazante Nadia Romina",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Carranza Juana ",
+        "phone": "",
+        "time": "10:32",
+        "timestamp": 1796995940963,
+        "type": "presencial"
+      },
+      "timestamp": 1796995940963
+    },
+    {
+      "id": "-P8_LNvaBScKWoKviJ-1",
+      "data": {
+        "assignedUser": "Pablos Patricia",
+        "description": "escrito",
+        "dni": "99999999",
+        "personName": "Exequiel Saucedo",
+        "phone": "",
+        "time": "10:44",
+        "timestamp": 1796996697933,
+        "type": "presencial"
+      },
+      "timestamp": 1796996697933
+    },
+    {
+      "id": "-P8_Lo_isf9ezfizooQ3",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "22222222",
+        "personName": "BALGUENET MIGUEL ANGEL",
+        "phone": "",
+        "time": "10:46",
+        "timestamp": 1796996811253,
+        "type": "presencial"
+      },
+      "timestamp": 1796996811253
+    },
+    {
+      "id": "-P8_Lsgp7HhSDqPkiA7g",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Makarchuk Gabriela Alejandra",
+        "phone": "",
+        "time": "10:47",
+        "timestamp": 1796996828092,
+        "type": "presencial"
+      },
+      "timestamp": 1796996828092
+    },
+    {
+      "id": "-P8_TBeCZuoaP9Gk4DfP",
+      "data": {
+        "assignedUser": "Bazante Nadia Romina",
+        "description": "",
+        "dni": "11111111",
+        "personName": "MANFREDINI CLAUDIA ",
+        "phone": "",
+        "time": "11:19",
+        "timestamp": 1796998744862,
+        "type": "presencial"
+      },
+      "timestamp": 1796998744862
+    },
+    {
+      "id": "-P8_Uz-UN7prc9dWqBMT",
+      "data": {
+        "assignedUser": "Pablos Patricia",
+        "description": "formulario 1A",
+        "dni": "34363469",
+        "personName": "TORRES VIVIANA JISEL",
+        "phone": "",
+        "time": "11:26",
+        "timestamp": 1796999213190,
+        "type": "presencial"
+      },
+      "timestamp": 1796999213190
+    },
+    {
+      "id": "-P8_gNRRAlVBvQsrIeai",
+      "data": {
+        "assignedUser": "Riveros Patricia Soledad",
+        "description": "Se le notificó el estado de la causa, para firma de escrito",
+        "dni": "11111111",
+        "personName": "Maciel Jorge e Isabel Santa Florentin",
+        "phone": "",
+        "time": "12:21",
+        "timestamp": 1797002463099,
+        "type": "presencial"
+      },
+      "timestamp": 1797002463099
     }
   ]
 }
