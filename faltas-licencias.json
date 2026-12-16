@@ -1,9 +1,9 @@
 {
   "app": "faltas-licencias",
   "version": 1,
-  "exportedAt": "2026-12-11T20:36:50.528Z",
+  "exportedAt": "2026-12-16T08:26:18.352Z",
   "origen": "firebase",
-  "total": 183,
+  "total": 184,
   "registros": [
     {
       "articulo": "art 295",
@@ -1124,6 +1124,14 @@
       "id": "idb25c393cfb14d8",
       "inicio": "2026-05-21",
       "nombre": "Ortega Lucia Noemi"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#edd400",
+      "dias": 1,
+      "id": "idb3612037281ec8",
+      "inicio": "2026-12-04",
+      "nombre": "Sosa Rita Cecilia"
     },
     {
       "articulo": "art 293",

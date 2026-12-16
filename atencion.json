@@ -1,6 +1,6 @@
 {
   "path": "atencion",
-  "exportedAt": "2026-12-11T20:34:00.753Z",
+  "exportedAt": "2026-12-16T08:24:23.183Z",
   "records": [
     {
       "id": "-OZnFobqAaWG1Ta6mrQw",
@@ -42268,6 +42268,230 @@
         "type": "presencial"
       },
       "timestamp": 1797002463099
+    },
+    {
+      "id": "-P8tKLB_BVZGmq1_5ER6",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "expte. alimentos ",
+        "dni": "11111111",
+        "personName": "Mora Tatiana ",
+        "phone": "",
+        "time": "07:52",
+        "timestamp": 1797331968914,
+        "type": "presencial"
+      },
+      "timestamp": 1797331968914
+    },
+    {
+      "id": "-P8tKVJM2--goiWese29",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "escrito alimentos, CyC",
+        "dni": "11111111",
+        "personName": "kurday carlos fabian",
+        "phone": "",
+        "time": "07:53",
+        "timestamp": 1797332010372,
+        "type": "presencial"
+      },
+      "timestamp": 1797332010372
+    },
+    {
+      "id": "-P8tQUDQqccDhfrbNz27",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "KUBITZ ESTEBAN MARTIN",
+        "phone": "",
+        "time": "08:19",
+        "timestamp": 1797333578768,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797333578768
+    },
+    {
+      "id": "-P8tXj9pFRBTBt8ufqUf",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Dominguez Carlos",
+        "phone": "",
+        "time": "08:51",
+        "timestamp": 1797335479083,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797335479083
+    },
+    {
+      "id": "-P8tctPwSOn643QI_GYE",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "BRITEZ RAUL",
+        "phone": "",
+        "time": "09:18",
+        "timestamp": 1797337093935,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797337093935
+    },
+    {
+      "id": "-P8tlY7Gklve6yu8mnYj",
+      "data": {
+        "assignedUser": "Pablos Patricia",
+        "description": "",
+        "dni": "99999999",
+        "personName": "Fiama Eugenia meyer",
+        "phone": "",
+        "time": "09:56",
+        "timestamp": 1797339361921,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797339361921
+    },
+    {
+      "id": "-P8tlbDcCJ1cA-I9smut",
+      "data": {
+        "assignedUser": "Pablos Patricia",
+        "description": "",
+        "dni": "77777777",
+        "personName": "Claudia Beatriz Villalba",
+        "phone": "",
+        "time": "09:56",
+        "timestamp": 1797339378713,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797339378713
+    },
+    {
+      "id": "-P8tleXAr4UymedSg8sc",
+      "data": {
+        "assignedUser": "Pablos Patricia",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Exequiel Saucedo",
+        "phone": "",
+        "time": "09:56",
+        "timestamp": 1797339392252,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797339392252
+    },
+    {
+      "id": "-P8tlmZq6kSX_F1ID9I2",
+      "data": {
+        "assignedUser": "Pablos Patricia",
+        "description": "",
+        "dni": "22222222",
+        "personName": "yanet ",
+        "phone": "",
+        "time": "09:57",
+        "timestamp": 1797339425190,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797339425190
+    },
+    {
+      "id": "-P8tlqh0fn9ItGD5Q4Ta",
+      "data": {
+        "assignedUser": "Pablos Patricia",
+        "description": "",
+        "dni": "33333333",
+        "personName": "Nuñez Daniela Fabiana",
+        "phone": "",
+        "time": "09:57",
+        "timestamp": 1797339442098,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797339442098
+    },
+    {
+      "id": "-P8tly-62nCB94aSTwv-",
+      "data": {
+        "assignedUser": "Pablos Patricia",
+        "description": "",
+        "dni": "77777777",
+        "personName": "rivero librada",
+        "phone": "",
+        "time": "09:57",
+        "timestamp": 1797339471992,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797339471992
+    },
+    {
+      "id": "-P8twdK0b7exGLU8XWOI",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "Escrito solicita setencia de divorcio",
+        "dni": "11111111",
+        "personName": "BRITEZ MIRIAN ESTELA",
+        "phone": "",
+        "time": "10:44",
+        "timestamp": 1797342270905,
+        "type": "presencial"
+      },
+      "timestamp": 1797342270905
+    },
+    {
+      "id": "-P8u8InPP0Y4-JTLfyjE",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "PARA PATROCINIO DE ACUERDO PARA HOMOLOGAR",
+        "dni": "48891869",
+        "personName": "SOSA Naila Noemi",
+        "phone": "(+54)3765401502",
+        "time": "11:39",
+        "timestamp": 1797345590587,
+        "type": "presencial"
+      },
+      "timestamp": 1797345590587
+    },
+    {
+      "id": "-P8u8IoHkBd2odSVrDW3",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "PARA PATROCINIO DE ACUERDO PARA HOMOLOGAR",
+        "dni": "48891869",
+        "personName": "SOSA Naila Noemi",
+        "phone": "(+54)3765401502",
+        "time": "11:39",
+        "timestamp": 1797345590644,
+        "type": "presencial"
+      },
+      "timestamp": 1797345590644
+    },
+    {
+      "id": "-P8uBIYLrtVepaZe-soJ",
+      "data": {
+        "assignedUser": "Sosa Rita Cecilia",
+        "description": "",
+        "dni": "11111111",
+        "personName": "PAIVA OLGA MARGARITA",
+        "phone": "",
+        "time": "11:52",
+        "timestamp": 1797346375993,
+        "type": "presencial"
+      },
+      "timestamp": 1797346375993
+    },
+    {
+      "id": "-P8uHuW7Kq9KFwvEmAL8",
+      "data": {
+        "assignedUser": "Pablos Patricia",
+        "description": "vinculacion VF: 40735/2025 y 39652/2025",
+        "dni": "20475559",
+        "personName": "ESPINOSA IRMA TERESA",
+        "phone": "(+54)3764533054",
+        "time": "12:21",
+        "timestamp": 1797348108483,
+        "type": "presencial"
+      },
+      "timestamp": 1797348108483
     }
   ]
 }
