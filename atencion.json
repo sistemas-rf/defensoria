@@ -1,6 +1,6 @@
 {
   "path": "atencion",
-  "exportedAt": "2026-12-16T08:24:23.183Z",
+  "exportedAt": "2026-12-18T08:27:20.878Z",
   "records": [
     {
       "id": "-OZnFobqAaWG1Ta6mrQw",
@@ -42492,6 +42492,188 @@
         "type": "presencial"
       },
       "timestamp": 1797348108483
+    },
+    {
+      "id": "-P8yT3uo2554iYeaCKhW",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Gimenez Bordon Cristina",
+        "phone": "",
+        "time": "07:49",
+        "timestamp": 1797418143497,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797418143497
+    },
+    {
+      "id": "-P8yzkaTI_neaUYUauhM",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "PARA CONTESTAR DIVORCIO",
+        "dni": "11111111",
+        "personName": "gomez ruben alberto",
+        "phone": "",
+        "time": "10:16",
+        "timestamp": 1797426973197,
+        "type": "presencial"
+      },
+      "timestamp": 1797426973197
+    },
+    {
+      "id": "-P8z0eJoKznOB8jctuuX",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Di Rago Nigra Ludmila Elena",
+        "phone": "",
+        "time": "10:24",
+        "timestamp": 1797427471780,
+        "type": "presencial"
+      },
+      "timestamp": 1797427471780
+    },
+    {
+      "id": "-P8z5DWSHnEtZmtEvQ1f",
+      "data": {
+        "assignedUser": "Pablos Patricia",
+        "description": "",
+        "dni": "88888888",
+        "personName": "oliveira jose",
+        "phone": "",
+        "time": "10:44",
+        "timestamp": 1797428668618,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797428668618
+    },
+    {
+      "id": "-P8z5QWZve_XNIgBkT-M",
+      "data": {
+        "assignedUser": "Pablos Patricia",
+        "description": "",
+        "dni": "43832033",
+        "personName": "ROBLEDO YANET ARIANA",
+        "phone": "",
+        "time": "10:45",
+        "timestamp": 1797428721873,
+        "type": "presencial"
+      },
+      "timestamp": 1797428721873
+    },
+    {
+      "id": "-P8z6qDqwJq0kk9VYzCV",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "BRITEZ RAUL",
+        "phone": "",
+        "time": "10:51",
+        "timestamp": 1797429093409,
+        "type": "presencial"
+      },
+      "timestamp": 1797429093409
+    },
+    {
+      "id": "-P8z6su3RvzgiK3zc3FO",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Dominguez Carlos",
+        "phone": "",
+        "time": "10:51",
+        "timestamp": 1797429104367,
+        "type": "presencial"
+      },
+      "timestamp": 1797429104367
+    },
+    {
+      "id": "-P8z7r4SEgdTTJjnZHgc",
+      "data": {
+        "assignedUser": "Bazante Nadia Romina",
+        "description": "firma demanda de alimentos ",
+        "dni": "11111111",
+        "personName": "Galeano Carina",
+        "phone": "",
+        "time": "10:55",
+        "timestamp": 1797429359087,
+        "type": "presencial"
+      },
+      "timestamp": 1797429359087
+    },
+    {
+      "id": "-P92h6ZI_vS5-blhel6K",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "asesoramiento ",
+        "dni": "11111111",
+        "personName": "Llanes felicia aurora",
+        "phone": "",
+        "time": "08:12",
+        "timestamp": 1797505972629,
+        "type": "presencial"
+      },
+      "timestamp": 1797505972629
+    },
+    {
+      "id": "-P92uQhuWl5zGKmUsZZK",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "vino el 16/12/26 escritos en CyC y Alimentos ",
+        "dni": "11111111",
+        "personName": "kurday carlos fabian",
+        "phone": "",
+        "time": "09:11",
+        "timestamp": 1797509463044,
+        "type": "presencial"
+      },
+      "timestamp": 1797509463044
+    },
+    {
+      "id": "-P92uZMtqnFrQFhObw1i",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "vino el 16/12/26 se le solicito constancia de terapia",
+        "dni": "11111111",
+        "personName": "rojas miguel angel",
+        "phone": "",
+        "time": "09:11",
+        "timestamp": 1797509498499,
+        "type": "presencial"
+      },
+      "timestamp": 1797509498499
+    },
+    {
+      "id": "-P92ucgAF_j1knHhqUXA",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "escrito adjunta terapia",
+        "dni": "11111111",
+        "personName": "vega maria laura",
+        "phone": "",
+        "time": "09:11",
+        "timestamp": 1797509516180,
+        "type": "presencial"
+      },
+      "timestamp": 1797509516180
+    },
+    {
+      "id": "-P93-tVPfUPigEMj9bDm",
+      "data": {
+        "assignedUser": "Corrales Alicia Mariela",
+        "description": "",
+        "dni": "11111111",
+        "personName": "FERNANDEZ KUHNLEIN JONATHAN ",
+        "phone": "",
+        "time": "09:39",
+        "timestamp": 1797511157892,
+        "type": "presencial"
+      },
+      "timestamp": 1797511157892
     }
   ]
 }
