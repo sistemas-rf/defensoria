@@ -2,649 +2,701 @@
   {
     "id": "03258ywAIshhSTYzyi1o",
     "data": {
+      "fecha": "2026-12-09",
+      "abogado": "Gonzalez Juan Jose",
+      "hora": "10:30",
+      "acuerdo": "total",
       "observaciones": "acuerdo total en alimentos, cuidado personal, comunicación y contacto, y permiso de viaje",
       "legajo": "18663/2026",
-      "hora": "10:30",
-      "abogado": "Gonzalez Juan Jose",
-      "estado": "finalizado",
-      "acuerdo": "total",
-      "fecha": "2026-12-09",
-      "representado": "CALISTRO ROBERTO"
+      "representado": "CALISTRO ROBERTO",
+      "estado": "finalizado"
     }
   },
   {
     "id": "076TzpmxdI3UfMYtQ9F2",
     "data": {
-      "estado": "cumplido",
-      "legajo": "172335/2026",
-      "fecha": "2026-11-12",
-      "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs.",
-      "hora": "07:30",
-      "acuerdo": "",
       "abogado": "Martinis Carlos Esteban",
-      "representado": "Leonoff Juan"
+      "fecha": "2026-11-12",
+      "acuerdo": "",
+      "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs.",
+      "legajo": "172335/2026",
+      "representado": "Leonoff Juan",
+      "hora": "07:30",
+      "estado": "cumplido"
     }
   },
   {
     "id": "0x8TZMRo5GJoKkNBkXP5",
     "data": {
-      "estado": "pendiente",
-      "legajo": "183746/2026",
       "fecha": "2026-11-06",
+      "legajo": "183746/2026",
       "acuerdo": "",
       "abogado": "Gonzalez Juan Jose",
-      "representado": "LOPEZ BARBARA",
+      "estado": "pendiente",
+      "hora": "07:30",
       "observaciones": "",
-      "hora": "07:30"
+      "representado": "LOPEZ BARBARA"
     }
   },
   {
     "id": "28uc827TFwDDMVJOcBDk",
     "data": {
-      "abogado": "Gonzalez Juan Jose",
-      "hora": "07:30",
-      "acuerdo": "parcial",
-      "legajo": "148515/2026",
       "estado": "finalizado",
+      "hora": "07:30",
       "representado": "SALINAS BOGADO MIRNA",
+      "legajo": "148515/2026",
+      "abogado": "Gonzalez Juan Jose",
       "fecha": "2026-09-17",
+      "acuerdo": "parcial",
       "observaciones": "Acuerdo parcial, por cuidado personal, comunicación y contacto y permiso de viaje."
     }
   },
   {
     "id": "2k8ki4RMaRDi6gL62wFr",
     "data": {
-      "fecha": "2026-11-24",
-      "representado": "DUARTE VANESA",
-      "estado": "pendiente",
-      "observaciones": "",
       "legajo": "199242/2026",
-      "hora": "10:30",
+      "representado": "DUARTE VANESA",
+      "acuerdo": "",
+      "fecha": "2026-11-24",
       "abogado": "Gonzalez Juan Jose",
-      "acuerdo": ""
+      "observaciones": "",
+      "estado": "pendiente",
+      "hora": "10:30"
     }
   },
   {
     "id": "47rq9tz8vPgmwyKvWsxA",
     "data": {
-      "representado": "Acosta Erika",
-      "legajo": "161814",
-      "hora": "10:00",
       "abogado": "Martinis Carlos Esteban",
-      "estado": "cumplido",
       "acuerdo": "",
-      "fecha": "2026-11-04",
-      "observaciones": "No se presento. Salida del palacio: 8:50 hs Regreso 11:45 hs"
+      "hora": "10:00",
+      "observaciones": "No se presento. Salida del palacio: 8:50 hs Regreso 11:45 hs",
+      "representado": "Acosta Erika",
+      "estado": "cumplido",
+      "legajo": "161814",
+      "fecha": "2026-11-04"
     }
   },
   {
     "id": "48abwjKUx3Yj2uScIbOq",
     "data": {
+      "fecha": "2026-10-04",
       "legajo": "155515/2026",
-      "abogado": "Martinis Carlos Esteban",
+      "observaciones": "Salida del palacio 8:50hs - regreso: 11:00 hs. \nAudiencia privada, se ofrecio propuesta.",
       "estado": "cumplido",
       "hora": "08:00",
-      "representado": "Medina Arturo",
       "acuerdo": "",
-      "observaciones": "Salida del palacio 8:50hs - regreso: 11:00 hs. \nAudiencia privada, se ofrecio propuesta.",
-      "fecha": "2026-10-04"
+      "abogado": "Martinis Carlos Esteban",
+      "representado": "Medina Arturo"
     }
   },
   {
     "id": "5l9bblXqU48eNc0JG497",
     "data": {
-      "acuerdo": "",
       "abogado": "Gonzalez Juan Jose",
-      "fecha": "2026-12-09",
-      "hora": "07:30",
-      "legajo": "185463/2026",
+      "acuerdo": "",
+      "representado": "GALEANO ALEJANDRO",
       "estado": "cumplido",
-      "observaciones": "se realizaron propuestas a la espera",
-      "representado": "GALEANO ALEJANDRO"
+      "hora": "07:30",
+      "fecha": "2026-12-09",
+      "legajo": "185463/2026",
+      "observaciones": "se realizaron propuestas a la espera"
     }
   },
   {
     "id": "6HDRQdGprUO3jcPai5nE",
     "data": {
-      "abogado": "Gonzalez Juan Jose",
-      "acuerdo": "",
       "observaciones": "",
-      "representado": "DE OLIVERA ESTEBAN",
-      "estado": "pendiente",
       "legajo": "183433/2026",
-      "hora": "10:30",
-      "fecha": "2026-11-13"
+      "acuerdo": "",
+      "abogado": "Gonzalez Juan Jose",
+      "fecha": "2026-11-13",
+      "estado": "pendiente",
+      "representado": "DE OLIVERA ESTEBAN",
+      "hora": "10:30"
     }
   },
   {
     "id": "6bdeyNjgS3NjXVPkD38x",
     "data": {
       "estado": "reprogramado",
-      "legajo": "197854/2026",
-      "fecha": "2026-11-27",
-      "acuerdo": "",
-      "abogado": "Gonzalez Juan Jose",
-      "representado": "RAMOS SERGIO",
       "hora": "07:30",
-      "observaciones": "La parte no se presento"
+      "representado": "RAMOS SERGIO",
+      "legajo": "197854/2026",
+      "acuerdo": "",
+      "fecha": "2026-11-27",
+      "observaciones": "La parte no se presento",
+      "abogado": "Gonzalez Juan Jose"
     }
   },
   {
     "id": "9Cw9L5Oty7seOscVDe4V",
     "data": {
       "observaciones": "",
-      "estado": "pendiente",
+      "fecha": "2026-11-17",
       "representado": "LARRAMENDIA DENIS",
       "legajo": "186738/2026",
-      "hora": "10:30",
-      "fecha": "2026-11-17",
       "abogado": "Gonzalez Juan Jose",
-      "acuerdo": ""
+      "acuerdo": "",
+      "estado": "pendiente",
+      "hora": "10:30"
+    }
+  },
+  {
+    "id": "AIOLwWqzpIgjtNYcsQl6",
+    "data": {
+      "acuerdo": "",
+      "abogado": "Gonzalez Juan Jose",
+      "hora": "08:00",
+      "representado": "Ortiz Gustavo",
+      "estado": "finalizado",
+      "observaciones": "las partes no se presentaron. Era un acuerdo en revisión por lo cual se cerró el legajo",
+      "legajo": "154306/2026",
+      "fecha": "2026-12-17"
     }
   },
   {
     "id": "AUc52WaZuyjBSM6aUCdR",
     "data": {
+      "representado": "Leonoff Juan",
+      "estado": "cumplido",
       "acuerdo": "",
+      "legajo": "172335/2026",
+      "hora": "07:30",
       "abogado": "Martinis Carlos Esteban",
       "fecha": "2026-11-12",
-      "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs.",
+      "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs."
+    }
+  },
+  {
+    "id": "AZ1ilgCDOFSyuUyX2wDz",
+    "data": {
+      "abogado": "Gonzalez Juan Jose",
+      "representado": "Paniagua Jorge",
+      "acuerdo": "total",
+      "estado": "finalizado",
+      "fecha": "2026-12-16",
       "hora": "07:30",
-      "estado": "cumplido",
-      "representado": "Leonoff Juan",
-      "legajo": "172335/2026"
+      "legajo": "212947",
+      "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto y permiso de viaje"
     }
   },
   {
     "id": "AnnysyUrHldU1XUmb1DP",
     "data": {
-      "estado": "pendiente",
-      "representado": "LEZCANO FRANCO",
-      "legajo": "175663/2026",
-      "fecha": "2026-11-25",
+      "abogado": "Gonzalez Juan Jose",
       "observaciones": "",
-      "hora": "10:30",
+      "fecha": "2026-11-25",
       "acuerdo": "",
-      "abogado": "Gonzalez Juan Jose"
+      "legajo": "175663/2026",
+      "representado": "LEZCANO FRANCO",
+      "hora": "10:30",
+      "estado": "pendiente"
     }
   },
   {
     "id": "B9987afgqIavHaYIJvZX",
     "data": {
+      "hora": "07:30",
+      "legajo": "153212/2026",
+      "acuerdo": "total",
       "fecha": "2026-09-30",
       "abogado": "Gonzalez Juan Jose",
-      "acuerdo": "total",
-      "representado": "GUNTHER FABIAN",
       "estado": "finalizado",
       "observaciones": "acuerdo en alimentos, comunicación y contacto y cuidado personal",
-      "legajo": "153212/2026",
-      "hora": "07:30"
+      "representado": "GUNTHER FABIAN"
     }
   },
   {
     "id": "C5xsPX4d6eWCV6pMokcb",
     "data": {
-      "fecha": "2026-09-28",
-      "observaciones": "acuerdo en comunicación y contacto, cuidado personal y permiso de viaje",
-      "acuerdo": "parcial",
-      "hora": "07:30",
       "representado": "MEDINA MARCELO",
       "estado": "finalizado",
-      "abogado": "Gonzalez Juan Jose",
-      "legajo": "157848/2026"
+      "hora": "07:30",
+      "legajo": "157848/2026",
+      "acuerdo": "parcial",
+      "fecha": "2026-09-28",
+      "observaciones": "acuerdo en comunicación y contacto, cuidado personal y permiso de viaje",
+      "abogado": "Gonzalez Juan Jose"
     }
   },
   {
     "id": "CEqzJ72Aal1cZGhjfFIo",
     "data": {
-      "fecha": "2026-10-19",
+      "estado": "pendiente",
       "hora": "10:00",
-      "observaciones": "",
-      "representado": "DA CRUZ CARLOS",
       "legajo": "174229/2026",
       "acuerdo": "",
-      "estado": "pendiente",
+      "observaciones": "",
+      "fecha": "2026-10-19",
+      "representado": "DA CRUZ CARLOS",
       "abogado": "Gonzalez Juan Jose"
     }
   },
   {
     "id": "CThOicxOnULFNGoZvJou",
     "data": {
-      "representado": "MEDINA ARTURO",
-      "abogado": "Gonzalez Juan Jose",
-      "acuerdo": "",
-      "hora": "09:00",
       "fecha": "2026-11-04",
+      "hora": "09:00",
       "observaciones": "",
+      "abogado": "Gonzalez Juan Jose",
       "legajo": "155515/2026",
-      "estado": "pendiente"
+      "representado": "MEDINA ARTURO",
+      "estado": "pendiente",
+      "acuerdo": ""
     }
   },
   {
     "id": "CXEeCWvsBs9pJKSlSjUQ",
     "data": {
-      "legajo": "183690/2026",
       "fecha": "2026-11-12",
+      "legajo": "183690/2026",
       "acuerdo": "",
-      "estado": "pendiente",
       "abogado": "Gonzalez Juan Jose",
-      "hora": "10:30",
+      "estado": "pendiente",
       "observaciones": "",
+      "hora": "10:30",
       "representado": "RODRIGUEZ TATIANA"
     }
   },
   {
     "id": "CjXbAtyXGdaVXp9EiGyC",
     "data": {
-      "legajo": "154061/2026",
-      "estado": "pendiente",
-      "fecha": "2026-10-14",
+      "representado": "Leishman Adrian",
       "acuerdo": "",
+      "estado": "pendiente",
+      "legajo": "154061/2026",
       "abogado": "Gonzalez Juan Jose",
-      "observaciones": "Audiencia Reprogramada",
       "hora": "10:30",
-      "representado": "Leishman Adrian"
+      "observaciones": "Audiencia Reprogramada",
+      "fecha": "2026-10-14"
     }
   },
   {
     "id": "Db3fUxbhM6DVSuuaOKl6",
     "data": {
       "fecha": "2026-12-14",
-      "hora": "09:00",
       "legajo": "169479/2023",
       "estado": "pendiente",
       "observaciones": "",
-      "acuerdo": "",
+      "hora": "09:00",
       "representado": "Maitena Evangelina y Milena Agustina MARTINEZ",
+      "acuerdo": "",
       "abogado": "Martinis Carlos Esteban"
     }
   },
   {
     "id": "E9eKvraV7vftS8XUVP9n",
     "data": {
-      "fecha": "2026-11-06",
       "observaciones": "",
-      "hora": "07:30",
-      "representado": "LOPEZ BARBARA",
       "acuerdo": "",
+      "estado": "pendiente",
       "legajo": "183746/2026",
       "abogado": "Gonzalez Juan Jose",
-      "estado": "pendiente"
+      "representado": "LOPEZ BARBARA",
+      "hora": "07:30",
+      "fecha": "2026-11-06"
     }
   },
   {
     "id": "EDgBIrT8ot9mGeL9CZs5",
     "data": {
-      "fecha": "2026-12-01",
       "hora": "08:00",
-      "observaciones": "Acuerdo total en alimentos, comunicación y contacto, cuidado personal y permiso de viaje",
+      "representado": "DE OLIVERA ESTEBAN",
       "acuerdo": "total",
-      "abogado": "Gonzalez Juan Jose",
+      "fecha": "2026-12-01",
       "legajo": "183443/2026",
-      "estado": "finalizado",
-      "representado": "DE OLIVERA ESTEBAN"
+      "abogado": "Gonzalez Juan Jose",
+      "observaciones": "Acuerdo total en alimentos, comunicación y contacto, cuidado personal y permiso de viaje",
+      "estado": "finalizado"
     }
   },
   {
     "id": "FIOeV76Fj4qtw390yOPn",
     "data": {
-      "observaciones": "Salida del palacio: 10:30 hs regreso 12:30 hs\nSe presento la propuesta",
-      "acuerdo": "",
+      "fecha": "2026-11-17",
       "abogado": "Martinis Carlos Esteban",
-      "estado": "cumplido",
-      "representado": "Larramendia Denis",
+      "observaciones": "Salida del palacio: 10:30 hs regreso 12:30 hs\nSe presento la propuesta",
       "legajo": "186738/2026",
+      "estado": "cumplido",
       "hora": "10:20",
-      "fecha": "2026-11-17"
+      "acuerdo": "",
+      "representado": "Larramendia Denis"
     }
   },
   {
     "id": "FeH7rgKayhisx22OXPpY",
     "data": {
       "estado": "finalizado",
-      "legajo": "147557/2026",
-      "acuerdo": "total",
       "abogado": "Gonzalez Juan Jose",
-      "fecha": "2026-09-23",
       "representado": "Vera Kevin",
-      "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto y permiso de viaje",
-      "hora": "07:30"
+      "acuerdo": "total",
+      "hora": "07:30",
+      "legajo": "147557/2026",
+      "fecha": "2026-09-23",
+      "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto y permiso de viaje"
     }
   },
   {
     "id": "GGvlYlBCG5GG28PXn5ge",
     "data": {
+      "legajo": "155428/2026",
+      "fecha": "2026-09-21",
+      "hora": "07:30",
+      "representado": "Alvez Melina",
       "estado": "reprogramado",
       "observaciones": "A la espera de nueva fecha",
-      "legajo": "155428/2026",
       "acuerdo": "",
-      "abogado": "Gonzalez Juan Jose",
-      "fecha": "2026-09-21",
-      "representado": "Alvez Melina",
-      "hora": "07:30"
+      "abogado": "Gonzalez Juan Jose"
     }
   },
   {
     "id": "Gg0Vlp0ZH6cnswMdoW1j",
     "data": {
-      "estado": "suspendido",
-      "legajo": "146896/2026",
-      "representado": "Almiron Oscar",
-      "fecha": "2026-09-10",
-      "observaciones": "La parte se presentó con abogado/a particular",
       "acuerdo": "",
+      "hora": "10:00",
+      "estado": "suspendido",
       "abogado": "Gonzalez Juan Jose",
-      "hora": "10:00"
+      "legajo": "146896/2026",
+      "observaciones": "La parte se presentó con abogado/a particular",
+      "fecha": "2026-09-10",
+      "representado": "Almiron Oscar"
     }
   },
   {
     "id": "GoNEDSRAuG5Ws7ipNDVN",
     "data": {
-      "representado": "MEDINA ARTURO",
-      "hora": "10:00",
-      "abogado": "Gonzalez Juan Jose",
       "observaciones": "La parte no asistió por cuestiones laborales, solicito nueva fecha de audiencia",
-      "acuerdo": "",
+      "hora": "10:00",
       "fecha": "2026-10-07",
+      "representado": "MEDINA ARTURO",
       "legajo": "155515/2026",
-      "estado": "reprogramado"
+      "acuerdo": "",
+      "estado": "reprogramado",
+      "abogado": "Gonzalez Juan Jose"
     }
   },
   {
     "id": "HCpComvZIdoa84tBrxoY",
     "data": {
+      "fecha": "2026-10-20",
+      "legajo": "154061/2026",
+      "acuerdo": "",
+      "hora": "10:00",
       "abogado": "Gonzalez Juan Jose",
       "estado": "cumplido",
-      "acuerdo": "",
-      "representado": "LEISHMAN ADRIAN",
-      "legajo": "154061/2026",
-      "hora": "10:00",
       "observaciones": "Reunión privada, propuestas de alimentos y comunicación y contacto realizadas",
-      "fecha": "2026-10-20"
+      "representado": "LEISHMAN ADRIAN"
     }
   },
   {
     "id": "HcZ20LnLPqowKScoXjhJ",
     "data": {
-      "acuerdo": "",
-      "abogado": "Gonzalez Juan Jose",
-      "fecha": "2026-10-01",
-      "estado": "finalizado",
       "observaciones": "Parte requirente desistió de la mediación",
+      "fecha": "2026-10-01",
       "legajo": "151207/2026",
+      "hora": "07:30",
+      "abogado": "Gonzalez Juan Jose",
       "representado": "REYES HUGO",
-      "hora": "07:30"
+      "acuerdo": "",
+      "estado": "finalizado"
     }
   },
   {
     "id": "JHibFX8ny8dDrTw6oTTq",
     "data": {
-      "observaciones": "Audiencia reprogramada por ausencia de parte requerida",
-      "estado": "reprogramado",
-      "legajo": "185463/2026",
-      "representado": "GALEANO ALEJANDRO",
       "hora": "07:30",
-      "abogado": "Gonzalez Juan Jose",
+      "estado": "reprogramado",
       "fecha": "2026-11-17",
-      "acuerdo": ""
+      "acuerdo": "",
+      "observaciones": "Audiencia reprogramada por ausencia de parte requerida",
+      "representado": "GALEANO ALEJANDRO",
+      "legajo": "185463/2026",
+      "abogado": "Gonzalez Juan Jose"
     }
   },
   {
     "id": "JPQNMjjlspO0IEL27XAd",
     "data": {
-      "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto y permiso de viaje",
-      "representado": "Gomez Ezequiel",
-      "hora": "07:00",
-      "estado": "finalizado",
-      "acuerdo": "total",
-      "fecha": "2026-09-09",
       "legajo": "146420/2026",
-      "abogado": "Gonzalez Juan Jose"
+      "acuerdo": "total",
+      "abogado": "Gonzalez Juan Jose",
+      "representado": "Gomez Ezequiel",
+      "fecha": "2026-09-09",
+      "estado": "finalizado",
+      "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto y permiso de viaje",
+      "hora": "07:00"
     }
   },
   {
     "id": "JZeJIdfYEV1STi9WWuwY",
     "data": {
-      "legajo": "150651/2026",
+      "hora": "10:30",
+      "abogado": "Gonzalez Juan Jose",
+      "acuerdo": "total",
       "observaciones": "acuerdo total en alimentos, cuidado personal, comunicación y contacto y permiso de viaje",
+      "representado": "RAMOS NAOMI",
       "estado": "finalizado",
       "fecha": "2026-12-04",
-      "hora": "10:30",
-      "acuerdo": "total",
-      "representado": "RAMOS NAOMI",
-      "abogado": "Gonzalez Juan Jose"
+      "legajo": "150651/2026"
     }
   },
   {
     "id": "KaJJRneh3v6Ee1OgEDLv",
     "data": {
-      "legajo": "174981",
-      "estado": "reprogramado",
-      "fecha": "2026-10-27",
-      "hora": "07:30",
-      "acuerdo": "",
       "abogado": "Gonzalez Juan Jose",
+      "acuerdo": "",
+      "representado": "Cuyer Nicolas",
+      "hora": "07:30",
+      "estado": "reprogramado",
+      "legajo": "174981",
       "observaciones": "La parte no asistió. A la espera de reprogramación",
-      "representado": "Cuyer Nicolas"
+      "fecha": "2026-10-27"
     }
   },
   {
     "id": "MYPV5Q5VJb93tAMobIqp",
     "data": {
-      "fecha": "2026-10-02",
-      "estado": "suspendido",
       "acuerdo": "",
+      "representado": "MUCHEVICZ JOSE",
+      "estado": "suspendido",
       "legajo": "152970/2026",
       "abogado": "Gonzalez Juan Jose",
+      "hora": "10:30",
       "observaciones": "",
-      "representado": "MUCHEVICZ JOSE",
-      "hora": "10:30"
+      "fecha": "2026-10-02"
     }
   },
   {
     "id": "N1KMZxCcryzG0ggKAhNu",
     "data": {
-      "observaciones": "",
       "acuerdo": "total",
-      "fecha": "2026-11-24",
-      "hora": "08:04",
-      "abogado": "Martinis Carlos Esteban",
-      "legajo": "196497/2026",
       "estado": "finalizado",
-      "representado": "Requieriente"
+      "legajo": "196497/2026",
+      "abogado": "Martinis Carlos Esteban",
+      "observaciones": "",
+      "hora": "08:04",
+      "representado": "Requieriente",
+      "fecha": "2026-11-24"
     }
   },
   {
     "id": "NXE5vusIHUT0DkxStQBb",
     "data": {
-      "representado": "SANABRIA ALBERTO",
-      "hora": "07:30",
-      "fecha": "2026-11-18",
-      "abogado": "Gonzalez Juan Jose",
       "observaciones": "",
+      "fecha": "2026-11-18",
       "acuerdo": "",
       "legajo": "178318/2026",
-      "estado": "pendiente"
+      "abogado": "Gonzalez Juan Jose",
+      "estado": "pendiente",
+      "hora": "07:30",
+      "representado": "SANABRIA ALBERTO"
     }
   },
   {
     "id": "NlPPvCRaPo2475QDlxSq",
     "data": {
-      "legajo": "123300/2026",
       "hora": "07:30",
-      "representado": "DA ROSA ELISA",
-      "estado": "finalizado",
-      "observaciones": "",
       "fecha": "2026-08-25",
-      "abogado": "Gonzalez Juan Jose",
-      "acuerdo": "total"
+      "representado": "DA ROSA ELISA",
+      "observaciones": "",
+      "legajo": "123300/2026",
+      "acuerdo": "total",
+      "estado": "finalizado",
+      "abogado": "Gonzalez Juan Jose"
     }
   },
   {
     "id": "PmlmQ32rl7odQgUUsXZu",
     "data": {
-      "hora": "10:30",
       "fecha": "2026-10-22",
-      "representado": "LEONOFF JUAN",
       "observaciones": "",
       "legajo": "172335/2026",
+      "abogado": "Gonzalez Juan Jose",
+      "hora": "10:30",
+      "representado": "LEONOFF JUAN",
       "acuerdo": "",
-      "estado": "pendiente",
-      "abogado": "Gonzalez Juan Jose"
+      "estado": "pendiente"
     }
   },
   {
     "id": "SgPLDPoxCaq4w7Kf5dj7",
     "data": {
-      "hora": "08:30",
+      "fecha": "2026-11-13",
+      "legajo": "150651/2026",
+      "observaciones": "",
       "abogado": "Gonzalez Juan Jose",
       "acuerdo": "",
-      "fecha": "2026-11-13",
-      "observaciones": "",
-      "legajo": "150651/2026",
-      "estado": "pendiente",
-      "representado": "RAMOS NAOMI"
+      "hora": "08:30",
+      "representado": "RAMOS NAOMI",
+      "estado": "pendiente"
     }
   },
   {
     "id": "SyMcznmszIhLk1tckmik",
     "data": {
+      "abogado": "Gonzalez Juan Jose",
       "representado": "Careaga Mayra",
       "observaciones": "Acuerdo total en alimentos",
       "acuerdo": "total",
-      "abogado": "Gonzalez Juan Jose",
-      "fecha": "2026-09-10",
       "hora": "07:30",
+      "estado": "finalizado",
       "legajo": "146412/2026",
-      "estado": "finalizado"
+      "fecha": "2026-09-10"
     }
   },
   {
     "id": "TigkPUcEhYZ2S7cEYI7t",
     "data": {
-      "estado": "cumplido",
-      "legajo": "172335/2026",
       "fecha": "2026-11-12",
       "abogado": "Martinis Carlos Esteban",
-      "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs.",
-      "acuerdo": "",
       "hora": "07:30",
-      "representado": "Leonoff Juan"
+      "representado": "Leonoff Juan",
+      "acuerdo": "",
+      "legajo": "172335/2026",
+      "estado": "cumplido",
+      "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs."
+    }
+  },
+  {
+    "id": "Tlqs19ArqAILTJpmLYsc",
+    "data": {
+      "representado": "DUARTE VANESA",
+      "observaciones": "",
+      "hora": "07:30",
+      "abogado": "Gonzalez Juan Jose",
+      "estado": "pendiente",
+      "legajo": "199242/2026",
+      "acuerdo": "",
+      "fecha": "2026-12-21"
     }
   },
   {
     "id": "TzqTOqDLc757E1r00TQN",
     "data": {
-      "hora": "10:30",
       "observaciones": "Se presento propuesta",
-      "representado": "Leonoff Juan",
       "fecha": "2026-11-12",
-      "acuerdo": "",
       "abogado": "Martinis Carlos Esteban",
       "legajo": "172335/2026",
-      "estado": "cumplido"
+      "hora": "10:30",
+      "acuerdo": "",
+      "estado": "cumplido",
+      "representado": "Leonoff Juan"
     }
   },
   {
     "id": "U0zXfyVYe2tzg8Y81bh1",
     "data": {
-      "estado": "finalizado",
       "representado": "SOSA NAILA",
       "legajo": "193892/2026",
       "acuerdo": "total",
       "fecha": "2026-11-27",
       "abogado": "Gonzalez Juan Jose",
       "observaciones": "Mediación a distancia zoom. Acuerdo total por alimentos, comunicación y contacto, cuidado personal y permiso de viaje",
+      "estado": "finalizado",
       "hora": "09:30"
     }
   },
   {
     "id": "UI58rWNgWR4Gu6TkjpsU",
     "data": {
-      "hora": "10:30",
-      "abogado": "Gonzalez Alberto Misael",
-      "observaciones": "",
+      "estado": "finalizado",
       "acuerdo": "total",
-      "fecha": "2026-08-31",
+      "hora": "10:30",
       "legajo": "129197/2026",
-      "representado": "ACOSTA ROMINA",
-      "estado": "finalizado"
+      "abogado": "Gonzalez Alberto Misael",
+      "fecha": "2026-08-31",
+      "observaciones": "",
+      "representado": "ACOSTA ROMINA"
+    }
+  },
+  {
+    "id": "UeqlJzKLeMOwK80xz8fl",
+    "data": {
+      "hora": "07:30",
+      "observaciones": "",
+      "representado": "MONTERO MAURICIO",
+      "estado": "pendiente",
+      "abogado": "Gonzalez Juan Jose",
+      "acuerdo": "",
+      "legajo": "212002/2026",
+      "fecha": "2026-12-23"
     }
   },
   {
     "id": "VJ911JWVw51itI8ex0qa",
     "data": {
-      "abogado": "Gonzalez Juan Jose",
-      "hora": "07:00",
-      "acuerdo": "total",
-      "fecha": "2026-09-09",
-      "legajo": "146420/2026",
       "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto, y permiso de viaje",
       "estado": "finalizado",
-      "representado": "Gomez Ezequiel"
+      "legajo": "146420/2026",
+      "acuerdo": "total",
+      "representado": "Gomez Ezequiel",
+      "hora": "07:00",
+      "fecha": "2026-09-09",
+      "abogado": "Gonzalez Juan Jose"
     }
   },
   {
     "id": "WK4O7RuRcNg5jSD5VjdU",
     "data": {
+      "fecha": "2026-12-10",
       "observaciones": "acuerdo total en alimentos, cuidado personal , comunicación y contacto y permiso viaje",
-      "representado": "ACOSTA ERIKA",
-      "abogado": "Gonzalez Juan Jose",
-      "legajo": "161814/2026",
       "hora": "10:30",
-      "estado": "finalizado",
+      "representado": "ACOSTA ERIKA",
+      "legajo": "161814/2026",
       "acuerdo": "total",
-      "fecha": "2026-12-10"
+      "abogado": "Gonzalez Juan Jose",
+      "estado": "finalizado"
     }
   },
   {
     "id": "WdHedW678nvt9g3jLPW9",
     "data": {
-      "estado": "pendiente",
-      "legajo": "154306/2026",
       "abogado": "Gonzalez Juan Jose",
-      "observaciones": "alimentos",
-      "acuerdo": "parcial",
       "fecha": "2026-09-29",
-      "representado": "ORTIZ GUSTAVO",
-      "hora": "07:30"
+      "acuerdo": "parcial",
+      "legajo": "154306/2026",
+      "observaciones": "alimentos",
+      "hora": "07:30",
+      "estado": "pendiente",
+      "representado": "ORTIZ GUSTAVO"
     }
   },
   {
     "id": "WlVhVQd7EtzjRtvrLmLp",
     "data": {
-      "fecha": "2026-10-22",
-      "hora": "09:00",
-      "acuerdo": "",
       "representado": "VALLEJOS WALTER",
-      "legajo": "169728/2026",
-      "abogado": "Gonzalez Juan Jose",
+      "hora": "09:00",
       "estado": "pendiente",
-      "observaciones": ""
+      "fecha": "2026-10-22",
+      "observaciones": "",
+      "abogado": "Gonzalez Juan Jose",
+      "acuerdo": "",
+      "legajo": "169728/2026"
     }
   },
   {
     "id": "XAXgMxQym7j6DG4ZMBlq",
     "data": {
-      "estado": "cumplido",
-      "legajo": "172335/2026",
       "hora": "07:30",
-      "representado": "Leonoff Juan",
-      "abogado": "Martinis Carlos Esteban",
       "fecha": "2026-11-12",
+      "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs.",
+      "representado": "Leonoff Juan",
+      "legajo": "172335/2026",
       "acuerdo": "",
-      "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs."
+      "estado": "cumplido",
+      "abogado": "Martinis Carlos Esteban"
     }
   },
   {
     "id": "YH8CBbRjQJaX9z15NQgc",
     "data": {
-      "estado": "finalizado",
       "legajo": "129197/2026",
-      "acuerdo": "total",
-      "fecha": "2026-08-26",
-      "abogado": "Gonzalez Juan Jose",
       "representado": "ACOSTA ROMINA",
+      "fecha": "2026-08-26",
+      "estado": "finalizado",
+      "acuerdo": "total",
+      "abogado": "Gonzalez Juan Jose",
       "hora": "10:00",
       "observaciones": "Reunión Privada"
     }
@@ -652,586 +704,651 @@
   {
     "id": "YnVp1CJIZ46t3UL9270g",
     "data": {
-      "legajo": "199242/2026",
       "fecha": "2026-11-24",
+      "hora": "10:30",
+      "representado": "Duarte Vanesa",
+      "abogado": "Martinis Carlos Esteban",
+      "legajo": "199242/2026",
       "observaciones": "",
       "estado": "cumplido",
-      "hora": "10:30",
-      "acuerdo": "parcial",
-      "representado": "Duarte Vanesa",
-      "abogado": "Martinis Carlos Esteban"
+      "acuerdo": "parcial"
     }
   },
   {
     "id": "ZMYszmSeVTkWMYwNIuu7",
     "data": {
-      "representado": "RODRIGUEZ TATIANA",
       "observaciones": "La parte no se presento",
-      "abogado": "Gonzalez Juan Jose",
-      "hora": "10:30",
-      "acuerdo": "",
-      "estado": "pendiente",
       "fecha": "2026-12-01",
-      "legajo": "183690/2026"
+      "representado": "RODRIGUEZ TATIANA",
+      "abogado": "Gonzalez Juan Jose",
+      "legajo": "183690/2026",
+      "hora": "10:30",
+      "estado": "pendiente",
+      "acuerdo": ""
     }
   },
   {
     "id": "Zft1Sf7AHIBTe6sA5i8g",
     "data": {
-      "legajo": "155428/2026",
-      "fecha": "2026-10-07",
-      "estado": "finalizado",
-      "hora": "07:30",
-      "representado": "Alvez Melina",
       "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto y permiso de viaje",
+      "fecha": "2026-10-07",
+      "hora": "07:30",
       "abogado": "Gonzalez Juan Jose",
+      "legajo": "155428/2026",
+      "representado": "Alvez Melina",
+      "estado": "finalizado",
       "acuerdo": "total"
     }
   },
   {
     "id": "afvjQ1fCMYYxjLi43BzS",
     "data": {
-      "representado": "Leonoff Juan",
-      "fecha": "2026-11-12",
-      "hora": "10:30",
-      "legajo": "172335/2026",
-      "observaciones": "Se presento propuesta",
       "estado": "cumplido",
+      "legajo": "172335/2026",
       "abogado": "Martinis Carlos Esteban",
-      "acuerdo": ""
+      "observaciones": "Se presento propuesta",
+      "fecha": "2026-11-12",
+      "acuerdo": "",
+      "hora": "10:30",
+      "representado": "Leonoff Juan"
     }
   },
   {
     "id": "bDOmTbm1GL6s4Hi6K9Ug",
     "data": {
-      "acuerdo": "parcial",
-      "abogado": "Gonzalez Alberto Misael",
-      "observaciones": "Acuerdo sobre Cuidado Personal, Comunicación y Contacto y Permiso de Viaje.-",
-      "hora": "07:30",
-      "estado": "finalizado",
       "representado": "LOPEZ",
-      "fecha": "2026-08-31",
-      "legajo": "119750/2026"
+      "hora": "07:30",
+      "abogado": "Gonzalez Alberto Misael",
+      "estado": "finalizado",
+      "legajo": "119750/2026",
+      "acuerdo": "parcial",
+      "observaciones": "Acuerdo sobre Cuidado Personal, Comunicación y Contacto y Permiso de Viaje.-",
+      "fecha": "2026-08-31"
     }
   },
   {
     "id": "bS6ds5ZMZ1VXzrqeE0sv",
     "data": {
-      "legajo": "139906/2026",
+      "observaciones": "Asesores de parte requerida. Sin acuerdo por comunicación y contacto",
       "fecha": "2026-09-08",
-      "estado": "finalizado",
       "representado": "Penayo Fabricio",
       "hora": "10:00",
+      "legajo": "139906/2026",
       "abogado": "Gonzalez Juan Jose",
-      "observaciones": "Asesores de parte requerida. Sin acuerdo por comunicación y contacto",
-      "acuerdo": ""
+      "acuerdo": "",
+      "estado": "finalizado"
     }
   },
   {
     "id": "bZ0LwicYU32SFyLpqkXm",
     "data": {
-      "hora": "08:48",
       "legajo": "216560/2026",
-      "representado": "BENITEZ DEBORA ALEJANDRA",
-      "estado": "pendiente",
       "fecha": "2026-12-11",
+      "estado": "pendiente",
+      "acuerdo": "",
       "abogado": "Magnani Enzo Luciano",
-      "observaciones": "207438/2026\nPIPKE URSULA EDIT PSNS GDA Y GBLR C/BENITEZ DEBORA ALEJANDRA S/VIOLENCIA FAMILIAR",
-      "acuerdo": ""
+      "hora": "08:48",
+      "representado": "BENITEZ DEBORA ALEJANDRA",
+      "observaciones": "207438/2026\nPIPKE URSULA EDIT PSNS GDA Y GBLR C/BENITEZ DEBORA ALEJANDRA S/VIOLENCIA FAMILIAR"
     }
   },
   {
     "id": "bcM5lkCwmkf6EUYXtJRf",
     "data": {
-      "legajo": "161814/2026",
       "representado": "ACOSTA ERIKA",
-      "fecha": "2026-11-25",
-      "estado": "reprogramado",
-      "hora": "07:30",
+      "legajo": "161814/2026",
       "observaciones": "",
-      "acuerdo": "",
-      "abogado": "Gonzalez Juan Jose"
+      "estado": "reprogramado",
+      "fecha": "2026-11-25",
+      "abogado": "Gonzalez Juan Jose",
+      "hora": "07:30",
+      "acuerdo": ""
     }
   },
   {
     "id": "bhoKeIMcZrZ4LSzvQlid",
     "data": {
-      "legajo": "186738/2026",
-      "hora": "01:30",
-      "estado": "finalizado",
-      "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto y permiso de viaje",
-      "representado": "Denis Larramendia",
-      "fecha": "2026-12-02",
       "acuerdo": "total",
-      "abogado": "Gonzalez Juan Jose"
+      "estado": "finalizado",
+      "representado": "Denis Larramendia",
+      "hora": "01:30",
+      "legajo": "186738/2026",
+      "abogado": "Gonzalez Juan Jose",
+      "fecha": "2026-12-02",
+      "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto y permiso de viaje"
     }
   },
   {
     "id": "cgexBe6egZkZGmKgcaeq",
     "data": {
-      "abogado": "Gonzalez Juan Jose",
-      "acuerdo": "",
       "hora": "07:30",
-      "observaciones": "Sin acuerdo por cuidado personal",
       "fecha": "2026-10-14",
       "legajo": "168081/2026",
-      "representado": "Kalen Jorge",
-      "estado": "finalizado"
+      "estado": "finalizado",
+      "abogado": "Gonzalez Juan Jose",
+      "observaciones": "Sin acuerdo por cuidado personal",
+      "acuerdo": "",
+      "representado": "Kalen Jorge"
     }
   },
   {
     "id": "ckui1MslQTDRnQCkcHhR",
     "data": {
-      "fecha": "2026-11-12",
-      "estado": "pendiente",
       "abogado": "Gonzalez Juan Jose",
-      "legajo": "172335/2026",
+      "representado": "LEONOFF JUAN",
+      "fecha": "2026-11-12",
+      "observaciones": "",
       "acuerdo": "",
       "hora": "07:30",
-      "representado": "LEONOFF JUAN",
-      "observaciones": ""
+      "legajo": "172335/2026",
+      "estado": "pendiente"
     }
   },
   {
     "id": "dEoxrDETT1oSFZ9pj6HZ",
     "data": {
-      "estado": "pendiente",
-      "legajo": "161814/2026",
-      "observaciones": "",
-      "acuerdo": "",
-      "representado": "ACOSTA ERIKA",
+      "hora": "10:30",
       "abogado": "Gonzalez Juan Jose",
       "fecha": "2026-11-04",
-      "hora": "10:30"
+      "representado": "ACOSTA ERIKA",
+      "observaciones": "",
+      "acuerdo": "",
+      "legajo": "161814/2026",
+      "estado": "pendiente"
     }
   },
   {
     "id": "drdChylLQfctUwh7aUqH",
     "data": {
-      "hora": "10:00",
-      "abogado": "Gonzalez Juan Jose",
-      "legajo": "165467/2026",
+      "representado": "Meaurio Federico",
       "acuerdo": "",
       "estado": "finalizado",
+      "legajo": "165467/2026",
+      "abogado": "Gonzalez Juan Jose",
+      "observaciones": "la parte no se presento y se cerro el legajo",
       "fecha": "2026-10-16",
-      "representado": "Meaurio Federico",
-      "observaciones": "la parte no se presento y se cerro el legajo"
+      "hora": "10:00"
     }
   },
   {
     "id": "ekPdS2mSDSyEs0ic2NbT",
     "data": {
-      "abogado": "Gonzalez Juan Jose",
-      "acuerdo": "total",
-      "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto y permiso de viaje",
-      "hora": "07:30",
       "fecha": "2026-10-07",
       "legajo": "155428/2026",
       "representado": "Marcelo Medina",
-      "estado": "finalizado"
+      "estado": "finalizado",
+      "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto y permiso de viaje",
+      "hora": "07:30",
+      "acuerdo": "total",
+      "abogado": "Gonzalez Juan Jose"
     }
   },
   {
     "id": "f1PmwGEeJDa8asZ5s0xz",
     "data": {
-      "hora": "08:00",
-      "legajo": "133395/2026",
       "representado": "GODOY MARIA ALEJANDRA",
+      "hora": "08:00",
+      "observaciones": "Sin acuerdo por alimentos",
       "estado": "finalizado",
       "fecha": "2026-08-28",
-      "observaciones": "Sin acuerdo por alimentos",
+      "abogado": "Gonzalez Juan Jose",
       "acuerdo": "",
-      "abogado": "Gonzalez Juan Jose"
+      "legajo": "133395/2026"
     }
   },
   {
     "id": "fPPj3A56cWvQhExPpAHn",
     "data": {
-      "observaciones": "",
+      "hora": "07:30",
       "representado": "MOREL CLAUDIA",
       "abogado": "Gonzalez Juan Jose",
       "acuerdo": "total",
-      "hora": "07:30",
       "estado": "finalizado",
-      "legajo": "132700/2026",
-      "fecha": "2026-08-26"
+      "observaciones": "",
+      "fecha": "2026-08-26",
+      "legajo": "132700/2026"
+    }
+  },
+  {
+    "id": "fS82wYEOYn3ZqEs4fCDZ",
+    "data": {
+      "estado": "pendiente",
+      "acuerdo": "",
+      "representado": "ACOSTA JUAN",
+      "hora": "10:00",
+      "abogado": "Gonzalez Juan Jose",
+      "legajo": "201135/2026",
+      "fecha": "2026-12-23",
+      "observaciones": ""
+    }
+  },
+  {
+    "id": "h0xV2cs1xwN9Z0ceLtZH",
+    "data": {
+      "fecha": "2026-12-23",
+      "observaciones": "",
+      "hora": "11:00",
+      "representado": "LEON SOLEDAD",
+      "abogado": "Gonzalez Juan Jose",
+      "legajo": "207878/2026",
+      "estado": "pendiente",
+      "acuerdo": ""
     }
   },
   {
     "id": "hNwdV9E5lczvG2Vy00eg",
     "data": {
+      "abogado": "Martinis Carlos Esteban",
+      "observaciones": "No se presento el representado\nHorario salida: 10:15hs Regreso: 11:40hs",
+      "acuerdo": "",
+      "representado": "Lezcano Franco",
+      "fecha": "2026-11-25",
       "legajo": "175663/2026",
       "hora": "10:15",
-      "fecha": "2026-11-25",
-      "estado": "pendiente",
-      "abogado": "Martinis Carlos Esteban",
-      "acuerdo": "",
-      "observaciones": "No se presento el representado\nHorario salida: 10:15hs Regreso: 11:40hs",
-      "representado": "Lezcano Franco"
+      "estado": "pendiente"
     }
   },
   {
     "id": "hVM6IHjRxszHWMXO5Kt4",
     "data": {
-      "abogado": "Gonzalez Juan Jose",
-      "acuerdo": "total",
-      "estado": "finalizado",
-      "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto y permiso de viaje",
       "legajo": "143658/2026",
+      "fecha": "2026-09-07",
       "representado": "Oviedo Jhonatan",
+      "estado": "finalizado",
+      "acuerdo": "total",
+      "abogado": "Gonzalez Juan Jose",
       "hora": "07:30",
-      "fecha": "2026-09-07"
+      "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto y permiso de viaje"
     }
   },
   {
     "id": "hrESQbprBWD9ilaAesVZ",
     "data": {
-      "hora": "07:30",
+      "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs.",
       "representado": "Leonoff Juan",
       "abogado": "Martinis Carlos Esteban",
-      "acuerdo": "",
-      "legajo": "172335/2026",
       "estado": "cumplido",
       "fecha": "2026-11-12",
-      "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs."
+      "legajo": "172335/2026",
+      "acuerdo": "",
+      "hora": "07:30"
     }
   },
   {
     "id": "iFjoJU6LCGZyPpUoLfpc",
     "data": {
-      "fecha": "2026-10-30",
       "acuerdo": "",
-      "estado": "cumplido",
-      "abogado": "Gonzalez Juan Jose",
-      "legajo": "175653",
-      "representado": "Lezcano Franco",
       "hora": "10:30",
-      "observaciones": "Se realizaron propuestas, a la espera de siguiente mediación"
+      "observaciones": "Se realizaron propuestas, a la espera de siguiente mediación",
+      "estado": "cumplido",
+      "representado": "Lezcano Franco",
+      "legajo": "175653",
+      "fecha": "2026-10-30",
+      "abogado": "Gonzalez Juan Jose"
     }
   },
   {
     "id": "iW5LnFMXZQoEqnrOIJBz",
     "data": {
+      "fecha": "2026-10-09",
+      "abogado": "Gonzalez Juan Jose",
+      "legajo": "154495/2026",
+      "estado": "finalizado",
       "representado": "BORRATH YANINA",
       "hora": "07:30",
-      "observaciones": "Acuerdo total en cuidado personal, comunicación y contacto y permiso de viaje",
-      "legajo": "154495/2026",
-      "abogado": "Gonzalez Juan Jose",
-      "estado": "finalizado",
       "acuerdo": "total",
-      "fecha": "2026-10-09"
+      "observaciones": "Acuerdo total en cuidado personal, comunicación y contacto y permiso de viaje"
     }
   },
   {
     "id": "joGwEuqwVU4wMqwGNBrz",
     "data": {
-      "legajo": "187160/2026",
-      "fecha": "2026-11-19",
-      "estado": "finalizado",
-      "hora": "07:30",
+      "abogado": "Gonzalez Juan Jose",
       "observaciones": "Acuerdo en todos los temas, solo sin acordar  atribución de hogar",
+      "fecha": "2026-11-19",
       "acuerdo": "parcial",
-      "representado": "MELGAREJO PATRICIA",
-      "abogado": "Gonzalez Juan Jose"
+      "hora": "07:30",
+      "legajo": "187160/2026",
+      "estado": "finalizado",
+      "representado": "MELGAREJO PATRICIA"
     }
   },
   {
     "id": "jxhLN7EQGVgjk8pYt5Li",
     "data": {
-      "fecha": "2026-11-18",
       "hora": "07:30",
-      "acuerdo": "",
       "observaciones": "No se presento la parte requerida, si mi cliente",
-      "abogado": "Martinis Carlos Esteban",
+      "fecha": "2026-11-18",
       "legajo": "178318/2026",
+      "estado": "cumplido",
+      "acuerdo": "",
       "representado": "Sanabria Alberto",
-      "estado": "cumplido"
+      "abogado": "Martinis Carlos Esteban"
     }
   },
   {
     "id": "klGmPo7Abl0ypGJ3YQGK",
     "data": {
-      "estado": "finalizado",
-      "representado": "Marcelo Medina",
-      "legajo": "157848",
-      "acuerdo": "parcial",
+      "hora": "07:30",
       "fecha": "2026-09-28",
+      "acuerdo": "parcial",
       "abogado": "Gonzalez Juan Jose",
       "observaciones": "acuerdo en cuidado personal, comunicación y contacto y permiso de viaje",
-      "hora": "07:30"
+      "legajo": "157848",
+      "representado": "Marcelo Medina",
+      "estado": "finalizado"
     }
   },
   {
     "id": "lOB52XEuTRubWksKQuPQ",
     "data": {
-      "hora": "10:00",
+      "acuerdo": "",
+      "estado": "cumplido",
       "legajo": "161814",
       "abogado": "Martinis Carlos Esteban",
-      "estado": "cumplido",
-      "representado": "Acosta Erika",
-      "acuerdo": "",
       "observaciones": "No se presento. Salida del palacio: 8:50 hs Regreso 11:45 hs",
+      "hora": "10:00",
+      "representado": "Acosta Erika",
       "fecha": "2026-11-04"
     }
   },
   {
     "id": "mDsuB3ZlwJ91PzxEaKmN",
     "data": {
-      "estado": "cumplido",
       "representado": "Leonoff Juan",
+      "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs.",
+      "hora": "10:30",
+      "acuerdo": "",
+      "estado": "cumplido",
       "legajo": "172335/2026",
       "fecha": "2026-11-12",
-      "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs.",
-      "abogado": "Martinis Carlos Esteban",
-      "acuerdo": "",
-      "hora": "10:30"
+      "abogado": "Martinis Carlos Esteban"
     }
   },
   {
     "id": "mKix6uAQtKaYhuCK6nle",
     "data": {
-      "acuerdo": "total",
+      "hora": "10:00",
+      "estado": "finalizado",
       "legajo": "135429/2026",
       "representado": "Atamañuk Agustin",
-      "abogado": "Gonzalez Juan Jose",
+      "observaciones": "Acuerdo total en alimentos, cuidado personal, y comunicación y contacto",
+      "acuerdo": "total",
       "fecha": "2026-09-09",
-      "estado": "finalizado",
-      "hora": "10:00",
-      "observaciones": "Acuerdo total en alimentos, cuidado personal, y comunicación y contacto"
+      "abogado": "Gonzalez Juan Jose"
     }
   },
   {
     "id": "nBW8qPEcqwFomA7eZum3",
     "data": {
-      "estado": "reprogramado",
-      "acuerdo": "",
-      "representado": "Alberto Sanabria",
       "legajo": "178318",
-      "abogado": "Gonzalez Juan Jose",
+      "acuerdo": "",
       "fecha": "2026-10-30",
+      "abogado": "Gonzalez Juan Jose",
+      "estado": "reprogramado",
+      "observaciones": "Se reprogramo audiencia por inasistencia de parte requirente",
       "hora": "07:30",
-      "observaciones": "Se reprogramo audiencia por inasistencia de parte requirente"
+      "representado": "Alberto Sanabria"
     }
   },
   {
     "id": "nazAkDXfPktwzoFUYBok",
     "data": {
-      "observaciones": "se relizaron propuestas, a la espera de segunda audiencia",
       "fecha": "2026-12-03",
-      "estado": "cumplido",
-      "acuerdo": "",
+      "representado": "ACOSTA JUAN ANGEL",
       "legajo": "201130/2026",
-      "abogado": "Gonzalez Juan Jose",
       "hora": "10:30",
-      "representado": "ACOSTA JUAN ANGEL"
+      "estado": "cumplido",
+      "abogado": "Gonzalez Juan Jose",
+      "observaciones": "se relizaron propuestas, a la espera de segunda audiencia",
+      "acuerdo": ""
     }
   },
   {
     "id": "ovh2BE9rXibMDTzGgqUc",
     "data": {
-      "hora": "07:30",
+      "representado": "AQUINO VICTOR",
       "legajo": "140737/2026",
+      "hora": "07:30",
+      "fecha": "2026-09-14",
       "estado": "finalizado",
       "observaciones": "Acuerdo parcial en cuidado personal, comunicación y contacto y permiso de viaje. No acuerdo en alimentos",
-      "fecha": "2026-09-14",
-      "representado": "AQUINO VICTOR",
-      "abogado": "Gonzalez Juan Jose",
-      "acuerdo": "parcial"
+      "acuerdo": "parcial",
+      "abogado": "Gonzalez Juan Jose"
     }
   },
   {
     "id": "pHCW5Q0pDYphYk1ejVmm",
     "data": {
-      "abogado": "Martinis Carlos Esteban",
-      "acuerdo": "",
-      "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs.",
+      "fecha": "2026-11-12",
       "representado": "Leonoff Juan",
-      "estado": "cumplido",
       "legajo": "172335/2026",
+      "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs.",
+      "acuerdo": "",
+      "abogado": "Martinis Carlos Esteban",
       "hora": "07:30",
-      "fecha": "2026-11-12"
+      "estado": "cumplido"
     }
   },
   {
     "id": "pzGCUYAU9sZUKPuMOi9H",
     "data": {
-      "hora": "07:30",
-      "abogado": "Martinis Carlos Esteban",
-      "acuerdo": "",
       "observaciones": "Se presento propuesta.\nSalida del palacio 7:30, regreso 9hs.",
-      "fecha": "2026-11-12",
       "representado": "Leonoff Juan",
+      "acuerdo": "",
+      "estado": "cumplido",
       "legajo": "172335/2026",
-      "estado": "cumplido"
+      "abogado": "Martinis Carlos Esteban",
+      "hora": "07:30",
+      "fecha": "2026-11-12"
     }
   },
   {
     "id": "qadP4O4JGMEMoTsjq0vz",
     "data": {
       "hora": "10:00",
+      "fecha": "2026-09-03",
       "legajo": "135043/2026",
-      "observaciones": "acuerdo total en cuidado personal y régimen de comunicación y contacto",
-      "abogado": "Gonzalez Juan Jose",
       "estado": "finalizado",
       "acuerdo": "total",
-      "fecha": "2026-09-03",
-      "representado": "POSDELEY ENRIQUE"
+      "observaciones": "acuerdo total en cuidado personal y régimen de comunicación y contacto",
+      "representado": "POSDELEY ENRIQUE",
+      "abogado": "Gonzalez Juan Jose"
+    }
+  },
+  {
+    "id": "rL5VTblFzrO0hlLCKPZ1",
+    "data": {
+      "hora": "10:30",
+      "observaciones": "",
+      "legajo": "115968/2026",
+      "fecha": "2026-12-23",
+      "estado": "pendiente",
+      "acuerdo": "",
+      "abogado": "Gonzalez Juan Jose",
+      "representado": "REQUIRENTE"
     }
   },
   {
     "id": "rNDuFEwWKtbgpLcyBFSR",
     "data": {
-      "abogado": "Martinis Carlos Esteban",
-      "estado": "cumplido",
-      "representado": "Lopez Barbara",
-      "acuerdo": "",
-      "legajo": "183746/2026",
       "observaciones": "salida del palacio: 7:20 hs, regreso 11hs. (se introdujo una mediacion a las 10:30 hs)",
+      "acuerdo": "",
       "hora": "07:30",
-      "fecha": "2026-11-06"
+      "representado": "Lopez Barbara",
+      "estado": "cumplido",
+      "legajo": "183746/2026",
+      "fecha": "2026-11-06",
+      "abogado": "Martinis Carlos Esteban"
     }
   },
   {
     "id": "rUONIHAuStv44lx7Jzw6",
     "data": {
-      "observaciones": "",
-      "abogado": "Gonzalez Juan Jose",
-      "acuerdo": "",
-      "representado": "MONTIEL FABIO",
-      "hora": "10:30",
       "estado": "pendiente",
+      "abogado": "Gonzalez Juan Jose",
+      "observaciones": "",
+      "hora": "10:30",
+      "legajo": "164788/2026",
+      "acuerdo": "",
       "fecha": "2026-10-23",
-      "legajo": "164788/2026"
+      "representado": "MONTIEL FABIO"
     }
   },
   {
     "id": "rlcqgp2KkewqA757Etrg",
     "data": {
-      "acuerdo": "total",
-      "abogado": "Gonzalez Juan Jose",
-      "estado": "finalizado",
-      "representado": "BRAGANZA YANINA",
-      "legajo": "143141/2026",
       "hora": "10:00",
+      "fecha": "2026-09-17",
+      "abogado": "Gonzalez Juan Jose",
+      "representado": "BRAGANZA YANINA",
       "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto y permiso de viaje",
-      "fecha": "2026-09-17"
+      "legajo": "143141/2026",
+      "estado": "finalizado",
+      "acuerdo": "total"
     }
   },
   {
     "id": "sOSQRyxXRaqhaagpUPPP",
     "data": {
-      "fecha": "2026-11-19",
-      "legajo": "1686663/2026",
-      "observaciones": "Acuerdo total en alimentos, cuidado personal y comunicación y contacto",
-      "hora": "10:00",
-      "estado": "finalizado",
       "acuerdo": "total",
+      "legajo": "1686663/2026",
       "abogado": "Gonzalez Juan Jose",
-      "representado": "CALISTRO ROBERTO"
+      "estado": "finalizado",
+      "fecha": "2026-11-19",
+      "observaciones": "Acuerdo total en alimentos, cuidado personal y comunicación y contacto",
+      "representado": "CALISTRO ROBERTO",
+      "hora": "10:00"
+    }
+  },
+  {
+    "id": "sWoyemIoo82OvI0iX9uy",
+    "data": {
+      "observaciones": "",
+      "abogado": "Gonzalez Juan Jose",
+      "acuerdo": "",
+      "fecha": "2026-12-21",
+      "legajo": "193028/2026",
+      "representado": "VILLALBA ARIANA",
+      "hora": "10:30",
+      "estado": "pendiente"
     }
   },
   {
     "id": "tGnXFM6D5q089KFILCyw",
     "data": {
-      "estado": "pendiente",
-      "legajo": "169728/2026",
-      "fecha": "2026-10-15",
-      "representado": "Vallejos Walter",
       "hora": "10:30",
-      "acuerdo": "",
       "observaciones": "",
-      "abogado": "Gonzalez Juan Jose"
+      "representado": "Vallejos Walter",
+      "estado": "pendiente",
+      "fecha": "2026-10-15",
+      "abogado": "Gonzalez Juan Jose",
+      "acuerdo": "",
+      "legajo": "169728/2026"
     }
   },
   {
     "id": "vbdnwWELYDfMq2oELsY4",
     "data": {
-      "estado": "pendiente",
-      "legajo": "196497/2026",
-      "observaciones": "",
-      "fecha": "2026-11-24",
-      "representado": "REQUIRENTE",
-      "acuerdo": "",
       "abogado": "Gonzalez Juan Jose",
-      "hora": "08:00"
+      "observaciones": "",
+      "acuerdo": "",
+      "fecha": "2026-11-24",
+      "hora": "08:00",
+      "legajo": "196497/2026",
+      "representado": "REQUIRENTE",
+      "estado": "pendiente"
     }
   },
   {
     "id": "whTMLgtvnTkUvNLN03cL",
     "data": {
       "representado": "DE OLIVERA ESTEBAN",
-      "observaciones": "",
       "fecha": "2026-11-13",
       "acuerdo": "",
-      "estado": "pendiente",
       "abogado": "Gonzalez Juan Jose",
+      "observaciones": "",
+      "hora": "10:30",
       "legajo": "183433/2026",
-      "hora": "10:30"
+      "estado": "pendiente"
     }
   },
   {
     "id": "x10CytwXHhR6G0Uiwi8k",
     "data": {
+      "estado": "pendiente",
+      "acuerdo": "",
+      "representado": "LUNA ABEL",
       "abogado": "Gonzalez Juan Jose",
       "legajo": "13062/2026",
-      "acuerdo": "",
-      "observaciones": "Reunion Privada",
-      "estado": "pendiente",
       "hora": "10:00",
-      "representado": "LUNA ABEL",
-      "fecha": "2026-08-28"
+      "fecha": "2026-08-28",
+      "observaciones": "Reunion Privada"
     }
   },
   {
     "id": "xTROGnwkm1TEjp9aNCHU",
     "data": {
-      "abogado": "Gonzalez Juan Jose",
-      "acuerdo": "",
-      "representado": "Galeano Carina",
       "observaciones": "Reunión privada, se realizaron las propuestas pertinentes",
       "estado": "cumplido",
-      "hora": "10:30",
+      "legajo": "164931/2026",
+      "acuerdo": "",
+      "representado": "Galeano Carina",
       "fecha": "2026-10-13",
-      "legajo": "164931/2026"
+      "hora": "10:30",
+      "abogado": "Gonzalez Juan Jose"
     }
   },
   {
     "id": "xpIkcAUcZeQCgxkS9yWb",
     "data": {
-      "hora": "10:00",
-      "abogado": "Gonzalez Juan Jose",
-      "acuerdo": "",
       "observaciones": "Se realizaron propuestas, y a la espera de nueva mediación",
-      "representado": "MELGAREJO PATRICIA",
-      "fecha": "2026-11-05",
+      "abogado": "Gonzalez Juan Jose",
+      "estado": "cumplido",
       "legajo": "187160/2026",
-      "estado": "cumplido"
+      "acuerdo": "",
+      "fecha": "2026-11-05",
+      "hora": "10:00",
+      "representado": "MELGAREJO PATRICIA"
     }
   },
   {
     "id": "xw9oi288Vyr27mFkZqmk",
     "data": {
-      "hora": "10:30",
-      "abogado": "Gonzalez Juan Jose",
-      "fecha": "2026-11-26",
-      "acuerdo": "",
       "representado": "VILLALBA ARIANA",
-      "legajo": "19308/206",
       "estado": "pendiente",
-      "observaciones": ""
+      "abogado": "Gonzalez Juan Jose",
+      "legajo": "19308/206",
+      "acuerdo": "",
+      "hora": "10:30",
+      "observaciones": "",
+      "fecha": "2026-11-26"
     }
   },
   {
     "id": "xzPjoh5LOQyIC9ADApFA",
     "data": {
-      "hora": "08:30",
-      "abogado": "Gonzalez Alberto Misael",
-      "observaciones": "",
-      "acuerdo": "total",
-      "fecha": "2026-09-10",
       "representado": "Ibarra Andrea",
+      "fecha": "2026-09-10",
       "legajo": "147874/2026",
-      "estado": "finalizado"
+      "abogado": "Gonzalez Alberto Misael",
+      "hora": "08:30",
+      "observaciones": "",
+      "estado": "finalizado",
+      "acuerdo": "total"
+    }
+  },
+  {
+    "id": "yrXs2WurarGF1vGxNW3C",
+    "data": {
+      "legajo": "196222/2026",
+      "fecha": "2026-12-17",
+      "estado": "finalizado",
+      "observaciones": "Acuerdo total en alimentos, cuidado personal, comunicación y contacto, permiso de viaje. Realizada por zoom",
+      "hora": "10:00",
+      "representado": "Vega Pereira Miguel",
+      "acuerdo": "total",
+      "abogado": "Gonzalez Juan Jose"
     }
   }
 ]

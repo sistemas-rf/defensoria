@@ -1,9 +1,9 @@
 {
   "app": "faltas-licencias",
   "version": 1,
-  "exportedAt": "2026-12-16T08:26:18.352Z",
+  "exportedAt": "2026-12-19T19:32:52.044Z",
   "origen": "firebase",
-  "total": 184,
+  "total": 186,
   "registros": [
     {
       "articulo": "art 295",
@@ -356,6 +356,14 @@
       "id": "id2dee23d7774468",
       "inicio": "2026-09-10",
       "nombre": "Cedron Noelia Aurora"
+    },
+    {
+      "articulo": "ART .272",
+      "color": "#2563eb",
+      "dias": 1,
+      "id": "id30d43b8abb853",
+      "inicio": "2026-12-17",
+      "nombre": "Gonzalez Alberto Misael"
     },
     {
       "articulo": "art 293",
@@ -852,6 +860,14 @@
       "id": "id802e82095ab368",
       "inicio": "2026-05-20",
       "nombre": "Gudiño Natalia Esther"
+    },
+    {
+      "articulo": "art 295",
+      "color": "#3465a4",
+      "dias": 2,
+      "id": "id816326a6fa8c3",
+      "inicio": "2026-12-14",
+      "nombre": "Ortega Lucia Noemi"
     },
     {
       "articulo": "art 295",

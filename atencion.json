@@ -1,6 +1,6 @@
 {
   "path": "atencion",
-  "exportedAt": "2026-12-18T08:27:20.878Z",
+  "exportedAt": "2026-12-19T19:14:07.998Z",
   "records": [
     {
       "id": "-OZnFobqAaWG1Ta6mrQw",
@@ -42674,6 +42674,160 @@
         "type": "presencial"
       },
       "timestamp": 1797511157892
+    },
+    {
+      "id": "-P97eQEFOYgTQYqA5ZE4",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Gimenez Bordon Cristina",
+        "phone": "",
+        "time": "07:19",
+        "timestamp": 1797589152820,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797589152820
+    },
+    {
+      "id": "-P97fXqAlBTe9e5-g1h9",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "Roldan Mirian Dalila",
+        "phone": "",
+        "time": "07:24",
+        "timestamp": 1797589446128,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797589446128
+    },
+    {
+      "id": "-P97fmzEKF3ux0_UDNqp",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "SOSA Naila Noemi",
+        "phone": "",
+        "time": "07:25",
+        "timestamp": 1797589512243,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797589512243
+    },
+    {
+      "id": "-P97gmuTZIRTiM_0Ojz3",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "BALGUENET MIGUEL ANGEL",
+        "phone": "",
+        "time": "07:29",
+        "timestamp": 1797589774083,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797589774083
+    },
+    {
+      "id": "-P985Gm9xI6xW9GSxiVN",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "escrito adjunta informe de culminación de terapia",
+        "dni": "11111111",
+        "personName": "lopez roque antonio ",
+        "phone": "",
+        "time": "09:20",
+        "timestamp": 1797596454132,
+        "type": "presencial"
+      },
+      "timestamp": 1797596454132
+    },
+    {
+      "id": "-P985MAvf4uLTkz0RXDo",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "escrito adjunta terapia",
+        "dni": "11111111",
+        "personName": "narciso rivero",
+        "phone": "",
+        "time": "09:21",
+        "timestamp": 1797596476264,
+        "type": "presencial"
+      },
+      "timestamp": 1797596476264
+    },
+    {
+      "id": "-P985Vh6tOcVZlnvmoU_",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "asesoramiento expte alimentos ",
+        "dni": "11111111",
+        "personName": "Deleon Guillermo",
+        "phone": "",
+        "time": "09:21",
+        "timestamp": 1797596515252,
+        "type": "presencial"
+      },
+      "timestamp": 1797596515252
+    },
+    {
+      "id": "-P98PPrj0qTiYdxcf5rI",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "asesoramiento VF",
+        "dni": "11111111",
+        "personName": "lachowski ines teresita",
+        "phone": "",
+        "time": "10:48",
+        "timestamp": 1797601734236,
+        "type": "presencial"
+      },
+      "timestamp": 1797601734236
+    },
+    {
+      "id": "-P98PjEI7e6_Dpbd4w0C",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "asesoramiento deteminacion de capacidad",
+        "dni": "11111111",
+        "personName": "reyes giménez luz maria",
+        "phone": "",
+        "time": "10:50",
+        "timestamp": 1797601817663,
+        "type": "telefonica"
+      },
+      "timestamp": 1797601817663
+    },
+    {
+      "id": "-P98RPNJG2Hh_Qyw4FoC",
+      "data": {
+        "assignedUser": "Pablos Patricia",
+        "description": "VUELVE EL LUNES ",
+        "dni": "99999999",
+        "personName": "RIVERO LIBRADA ",
+        "phone": "",
+        "time": "10:57",
+        "timestamp": 1797602256526,
+        "type": "telefonica"
+      },
+      "timestamp": 1797602256526
+    },
+    {
+      "id": "-P98YWJLpqkhR1QcQdjN",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "asesoramiento filiacion ",
+        "dni": "11111111",
+        "personName": "venialgo Luján ",
+        "phone": "",
+        "time": "11:28",
+        "timestamp": 1797604119958,
+        "type": "presencial"
+      },
+      "timestamp": 1797604119958
     }
   ]
 }
