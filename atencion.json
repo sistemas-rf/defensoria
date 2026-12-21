@@ -1,6 +1,6 @@
 {
   "path": "atencion",
-  "exportedAt": "2026-12-19T19:14:07.998Z",
+  "exportedAt": "2026-12-21T21:06:54.864Z",
   "records": [
     {
       "id": "-OZnFobqAaWG1Ta6mrQw",
@@ -42828,6 +42828,118 @@
         "type": "presencial"
       },
       "timestamp": 1797604119958
+    },
+    {
+      "id": "-P9N9EZghdU4dQEI6toc",
+      "data": {
+        "assignedUser": "Pablos Patricia",
+        "description": "escrito",
+        "dni": "92778023",
+        "personName": "Rivero Librada",
+        "phone": "",
+        "time": "07:32",
+        "timestamp": 1797849151873,
+        "type": "presencial"
+      },
+      "timestamp": 1797849151873
+    },
+    {
+      "id": "-P9NCsC3jjLJ83p8VLI2",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "AGUERO SOLANGE BEATRIZ ",
+        "phone": "",
+        "time": "07:48",
+        "timestamp": 1797850104733,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797850104733
+    },
+    {
+      "id": "-P9NIKMVygL-VQbM-Fkg",
+      "data": {
+        "assignedUser": "Corrales Alicia Mariela",
+        "description": "se le indicó que solicite DERIVACIÓN al CEJUME para iniciarl el Cuidado Personal.",
+        "dni": "11111111",
+        "personName": "MEDINA MARCELO LEONEL",
+        "phone": "",
+        "time": "08:12",
+        "timestamp": 1797851534920,
+        "type": "presencial"
+      },
+      "timestamp": 1797851534920
+    },
+    {
+      "id": "-P9NRCUjZ4hBvFu_oeba",
+      "data": {
+        "assignedUser": "Fioravante Romulo",
+        "description": "",
+        "dni": "11111111",
+        "personName": "SOSA Naila Noemi",
+        "phone": "",
+        "time": "08:51",
+        "timestamp": 1797853861973,
+        "type": "whatsapp"
+      },
+      "timestamp": 1797853861973
+    },
+    {
+      "id": "-P9NUILCEKFDUNYxnQ-9",
+      "data": {
+        "assignedUser": "Riveros Patricia Soledad",
+        "description": "Firma escrito expediente 134990/2025",
+        "dni": "41694478",
+        "personName": "KATIA VILLALBA ",
+        "phone": "(+54)3764284994",
+        "time": "09:04",
+        "timestamp": 1797854672371,
+        "type": "presencial"
+      },
+      "timestamp": 1797854672371
+    },
+    {
+      "id": "-P9O8u41tFkBB_PcBBcH",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "escrito se notifica resolución de guarda",
+        "dni": "11111111",
+        "personName": "roa loreta ",
+        "phone": "",
+        "time": "12:10",
+        "timestamp": 1797865841070,
+        "type": "presencial"
+      },
+      "timestamp": 1797865841070
+    },
+    {
+      "id": "-P9O924cGYZRPavgptnt",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "escrito solicita se agregue como sistema de apoyo ",
+        "dni": "11111111",
+        "personName": "reyes luz maria",
+        "phone": "",
+        "time": "12:11",
+        "timestamp": 1797865877972,
+        "type": "presencial"
+      },
+      "timestamp": 1797865877972
+    },
+    {
+      "id": "-P9O9JRD-myEq7R7WaMM",
+      "data": {
+        "assignedUser": "Palacios Ana Gabriela",
+        "description": "acta en el que se asesora que cumplido al mayorìa de edad puede iniciar el los tramites de alimentos ",
+        "dni": "11111111",
+        "personName": "giovani diaz (MPC)",
+        "phone": "",
+        "time": "12:12",
+        "timestamp": 1797865949049,
+        "type": "presencial"
+      },
+      "timestamp": 1797865949049
     }
   ]
 }
