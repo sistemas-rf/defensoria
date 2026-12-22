@@ -492,4 +492,81 @@ el.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 el.title=el.ariaLabel='Posadas: '+t+', '+g+' °C';el.hidden=false}catch(e){}}
 clima();setInterval(clima,9e5);
 })();
-</script></body></html>
+</script><!-- Reporte estadístico (bloque independiente) -->
+<style>
+#rep{position:fixed;inset:0;z-index:60;display:none;overflow:auto;background:#f8f7fc;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+#rep.on{display:block}
+.rw{max-width:1100px;margin:auto;padding:20px 16px 48px}
+.rh{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.rh h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.2}
+.rt{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
+.rt button{padding:6px 13px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:.83rem;font-weight:600}
+.rt button[aria-pressed=true]{background:#6d28d9;border-color:#6d28d9;color:#fff}
+.rk,.rg{display:grid;gap:14px;margin-bottom:14px}
+.rk{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.rg{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.rk div,.rc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow-card);min-width:0}
+.rk b{display:block;font-size:2rem;font-weight:800;color:#4c1d95;line-height:1.2}
+.rk span,.rc p{color:var(--ink-3);font-size:.83rem}
+.rc h3{font-size:1rem;margin-bottom:12px}
+.rb{display:grid;grid-template-columns:minmax(0,38%) 1fr auto;gap:10px;align-items:center;margin:7px 0;font-size:.83rem}
+.rb span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rb i{display:block;height:10px;border-radius:9px;background:#ede9fe;overflow:hidden}
+.rb u{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#a78bfa,#6d28d9)}
+.rd{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.rd svg{width:160px;height:160px;flex:none;margin:auto}
+.rd ul{list-style:none;padding:0;flex:1;min-width:170px;font-size:.83rem}
+.rd li{display:flex;gap:8px;align-items:center;margin:5px 0}
+.rd li i{width:10px;height:10px;border-radius:3px;flex:none}
+.rd li b{margin-left:auto}
+.rv{display:flex;align-items:flex-end;gap:5px;height:180px}
+.rv div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:.7rem;color:var(--ink-3);min-width:0}
+.rv u{width:100%;max-width:38px;border-radius:7px 7px 2px 2px;background:linear-gradient(#8b5cf6,#c4b5fd)}
+@media print{#rep,#rb{display:none!important}}
+</style>
+<script>
+(()=>{
+const COL=['#6d28d9','#0ea5e9','#f59e0b','#10b981','#ec4899','#8b5cf6','#94a3b8'];
+const DIM=['estado','tipo','materia','proceso','responsable','modo','asignado','operador','condicion','ciudad','juzgado','causa','detalle','firma','prioridad','atendio','articulo','destinatario','periodo','defensoria'];
+const group=(list,get,val=()=>1)=>{const g=new Map();list.forEach(r=>{const s=String(get(r)??'').trim()||'Sin dato',k=s.toLowerCase(),o=g.get(k)||[s,0];o[1]+=val(r);g.set(k,o)});return[...g.values()].sort((a,b)=>b[1]-a[1])};
+const top=(a,n)=>a.length>n?[...a.slice(0,n-1),['Resto',a.slice(n-1).reduce((s,x)=>s+x[1],0)]]:a;
+const card=(t,h,n='')=>`<section class="rc"><h3>${t}</h3>${h}${n?`<p>${n}</p>`:''}</section>`;
+const none='<p>Todavía no hay datos para graficar.</p>';
+const bars=(t,a)=>{const m=Math.max(...a.map(x=>x[1]),1);return card(t,a.map(([l,n])=>`<div class="rb"><span title="${esc(l)}">${esc(l)}</span><i><u style="width:${n/m*100}%"></u></i><b>${n}</b></div>`).join('')||none)};
+const donut=(t,a)=>{const s=a.reduce((x,y)=>x+y[1],0);if(!s)return card(t,none);let off=0;return card(t,`<div class="rd"><svg viewBox="0 0 42 42" role="img" aria-label="${esc(t)}">${a.map(([l,n],i)=>{const p=n/s*100,c=`<circle cx="21" cy="21" r="15.9155" fill="none" stroke="${COL[i]}" stroke-width="6" stroke-dasharray="${p} ${100-p}" stroke-dashoffset="${25-off}"><title>${esc(l)}: ${n}</title></circle>`;off+=p;return c}).join('')}<text x="21" y="23" text-anchor="middle" font-size="6" font-weight="800">${s}</text></svg><ul>${a.map(([l,n],i)=>`<li><i style="background:${COL[i]}"></i>${esc(l)}<b>${Math.round(n/s*100)}%</b></li>`).join('')}</ul></div>`)};
+const cols=(t,a)=>{const m=Math.max(...a.map(x=>x[1]),1);return card(t,`<div class="rv">${a.map(([l,n])=>`<div title="${l}: ${n}"><b>${n||''}</b><u style="height:${n/m*75}%"></u>${l}</div>`).join('')}</div>`)};
+const months=(list,dir=-1)=>{const d=new Date(T+'T00:00');return Array.from({length:12},(_,i)=>{const x=new Date(d.getFullYear(),d.getMonth()+(dir<0?i-11:i),1),k=iso(x).slice(0,7);return[x.toLocaleDateString('es-AR',{month:'short'}).replace('.',''),list.filter(r=>String(r.fecha||'').startsWith(k)).length]})};
+const kpis=a=>`<div class="rk">${a.map(([l,n])=>`<div><b>${n}</b><span>${l}</span></div>`).join('')}</div>`;
+const grid=a=>`<div class="rg">${a.join('')}</div>`;
+function book(k){
+ const m=M[k],l=rows(k),out=[],has=f=>l.some(r=>String(r[f]??'').trim());
+ const k1=[['Registros totales',l.length]];
+ if(m.f.some(f=>f[0]=='fecha'))k1.push(['Este mes',l.filter(r=>String(r.fecha||'').startsWith(T.slice(0,7))).length],['Este año',l.filter(r=>String(r.fecha||'').startsWith(T.slice(0,4))).length]);
+ if(m.cl||m.f.some(f=>f[0]=='estado'&&f[3]))k1.push(['Abiertos',l.filter(r=>!closed(k,r)).length]);
+ if(!l.length)return kpis(k1)+card(m.t,none);
+ if(m.f.some(f=>f[0]=='fecha')){out.push(cols('Últimos 12 meses',months(l)));
+  const y=group(l.filter(r=>r.fecha),r=>String(r.fecha).slice(0,4)).sort((a,b)=>a[0].localeCompare(b[0])).slice(-8);if(y.length>1)out.push(cols('Por año',y))}
+ DIM.filter(d=>m.f.some(f=>f[0]==d)&&has(d)).slice(0,4).forEach((d,i)=>{const t='Por '+m.f.find(f=>f[0]==d)[1].toLowerCase(),g=group(l,r=>r[d]);out.push(i?bars(t,top(g,8)):donut(t,top(g,6)))});
+ if(k=='ina')out.push(bars('Días por agente',group(l,r=>r.agente,r=>+r.dias||0).slice(0,10)));
+ if(k=='fer')out.push(bars('Días solicitados por persona',group(l,r=>r.personal,r=>+r.dias||0).slice(0,10)));
+ return kpis(k1)+grid(out);
+}
+const views={
+ panel:['Resumen general',()=>{const all=Object.keys(M).map(k=>[M[k].t,rows(k).length]).sort((a,b)=>b[1]-a[1]),f=Object.keys(M).flatMap(k=>rows(k));
+  return kpis([['Registros totales',f.length],['Audiencias del día y próximas',auds().length],['Vencen en 3 días o vencidos',venc().length]])+grid([bars('Registros por solapa',all),cols('Actividad de los últimos 12 meses',months(f))])}],
+ agenda:['Audiencias del día',()=>{const a=auds();return kpis([['Hoy',a.filter(r=>r.fecha==T).length],['Hoy y próximas',a.length]])+grid([cols('Próximos 12 meses',months(a,1)),donut('Por origen',group(a,r=>M[r._k].t)),donut('Por estado',top(group(a,r=>r.estado),6))])}],
+ venc:['Vencimientos',()=>{const v=venc();return kpis([['Vencidos',v.filter(x=>x.n<0).length],['Vencen hoy',v.filter(x=>!x.n).length],['En 1 a 3 días',v.filter(x=>x.n>0).length]])+grid([donut('Por urgencia',group(v,x=>x.n<0?'Vencido':x.n?'Próximo':'Hoy')),bars('Por solapa',group(v,x=>M[x.k].t))])}]
+};
+Object.keys(M).forEach(k=>views[k]=[M[k].t,()=>book(k)]);
+const el=document.createElement('div');el.id='rep';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-label','Reporte estadístico');document.body.append(el);
+const btn=document.createElement('button');btn.id='rb';btn.className='gh';btn.type='button';btn.textContent='Reporte';
+document.querySelector('header.top [data-a="help"]').before(btn);
+let cur='panel';
+const draw=()=>{el.innerHTML=`<div class="rw"><div class="rh"><h2>${views[cur][0]}</h2><button class="gh" data-r="x">Cerrar</button></div><nav class="rt" aria-label="Solapas del reporte">${Object.entries(views).map(([k,v])=>`<button data-r="${k}" aria-pressed="${k==cur}">${v[0]}</button>`).join('')}</nav>${views[cur][1]()}</div>`};
+const close=()=>{el.classList.remove('on');document.body.style.overflow='';btn.focus()};
+btn.onclick=()=>{cur=views[S.v]?S.v:'panel';draw();el.classList.add('on');el.scrollTop=0;document.body.style.overflow='hidden';el.querySelector('[data-r=x]').focus()};
+el.onclick=e=>{const b=e.target.closest('[data-r]');if(!b)return;if(b.dataset.r=='x')return close();cur=b.dataset.r;draw();el.querySelector(`[data-r="${cur}"]`).focus({preventScroll:true})};
+addEventListener('keydown',e=>{if(e.key=='Escape'&&el.classList.contains('on'))close()});
+})();
+</script>
+</body></html>
